@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-11-27T19:08:17+00:00",
+  "last_run": "2026-11-28T17:43:13+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -23080,7 +23080,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1405.html",
         "created_on": "2026-11-24T17:28:55.000Z",
-        "last_modified_on": "2026-11-24T17:55:55.000Z",
+        "last_modified_on": "2026-11-28T05:17:55.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -43866,13 +43866,18 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-11-25T15:39:07Z",
+        "last_activity": "2026-11-27T22:07:25Z",
         "proposal_id": null,
         "pr_number": 13,
         "vote_thread": null,
         "reviews": {
           "accepted": [],
-          "commented": [],
+          "commented": [
+            {
+              "name": "jankalinic",
+              "timestamp": "2026-11-27T22:07:25Z"
+            }
+          ],
           "changes_requested": []
         }
       }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T19:08:14Z",
+  "last_updated": "2026-11-28T17:43:11Z",
   "proposals": {
     "pr-4": {
       "pr_number": 4,
@@ -243,10 +243,15 @@
       "web_url": "https://github.com/streamshub/proposals/pull/13",
       "reviews": {
         "accepted": [],
-        "commented": [],
+        "commented": [
+          {
+            "name": "jankalinic",
+            "timestamp": "2026-11-27T22:07:25Z"
+          }
+        ],
         "changes_requested": []
       },
-      "last_activity": "2026-11-25T15:39:07Z",
+      "last_activity": "2026-11-27T22:07:25Z",
       "activity_status": "green",
       "last_activity_age": "0 days",
       "amendments": [],
@@ -1303,13 +1308,18 @@
           "patch": "@@ -17,4 +17,5 @@ File name format and numbering is validated by the CI workflow defined in [valid\n | 002 | [StreamsHub MCP: Strimzi MCP proposal](./002-streamshub-mcp-strimzi.md)           |\n | 003 | [Donation of streamshub-mcp to Strimzi](./003-donate-streamshub-mcp-to-strimzi.md) |\n | 004 | [StreamsHub Console: Migrate the Console CRD API Group to `console.streamshub.io`](./004-streamshub-io-namespace-migration.md) |\n+| 005 | [StreamsHub Console: Local Developer Workflow Tooling (`devup`)](./005-developer-workflow-tooling.md) |\n "
         }
       ],
-      "updated_at": "2026-11-25T15:39:07Z",
+      "updated_at": "2026-11-27T22:07:25Z",
       "head_sha": "246e8685ab54a3845c4b8078d8d35e598f8ebe7b",
       "frozen": false,
       "reviews_snapshot": [],
-      "comments_snapshot": [],
+      "comments_snapshot": [
+        {
+          "name": "jankalinic",
+          "timestamp": "2026-11-27T22:07:25Z"
+        }
+      ],
       "snapshots_fetched": true
     }
   },
-  "watermark": "2026-11-25T15:39:07Z"
+  "watermark": "2026-11-27T22:07:25Z"
 }
