@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-11-28T17:43:13+00:00",
+  "last_run": "2026-11-29T18:05:35+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -43577,7 +43577,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-11-23T18:33:29Z",
+        "last_activity": "2026-11-29T04:53:22Z",
         "proposal_id": null,
         "pr_number": 261,
         "vote_thread": null,
@@ -43615,6 +43615,27 @@
               "timestamp": "2026-11-27T14:32:23Z"
             }
           ],
+          "changes_requested": []
+        }
+      },
+      "strimzi:pr-264": {
+        "key": "strimzi:pr-264",
+        "project": "strimzi",
+        "reference": "SIP-PR-264",
+        "title": "Disabling the Cluster and Client Certificate Authorities",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/sips/SIP-PR-264.html",
+        "created_on": "2026-11-28T20:20:22Z",
+        "last_modified_on": null,
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": "2026-11-28T20:41:58Z",
+        "proposal_id": null,
+        "pr_number": 264,
+        "vote_thread": null,
+        "reviews": {
+          "accepted": [],
+          "commented": [],
           "changes_requested": []
         }
       },
