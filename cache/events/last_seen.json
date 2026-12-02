@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-11-30T22:50:05+00:00",
+  "last_run": "2026-12-02T07:08:42+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -22978,7 +22978,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1398.html",
         "created_on": "2026-11-17T19:45:22.000Z",
-        "last_modified_on": "2026-11-26T20:12:07.000Z",
+        "last_modified_on": "2026-12-01T20:17:34.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23029,7 +23029,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1401.html",
         "created_on": "2026-11-20T16:29:45.000Z",
-        "last_modified_on": "2026-11-20T16:32:51.000Z",
+        "last_modified_on": "2026-12-01T22:38:00.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23114,7 +23114,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1407.html",
         "created_on": "2026-11-27T04:22:18.000Z",
-        "last_modified_on": "2026-11-27T05:25:45.000Z",
+        "last_modified_on": "2026-12-01T22:54:28.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23131,7 +23131,41 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1408.html",
         "created_on": "2026-11-30T09:04:38.000Z",
-        "last_modified_on": "2026-11-30T14:39:12.000Z",
+        "last_modified_on": "2026-12-01T08:40:55.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1409": {
+        "key": "kafka:kip-1409",
+        "project": "kafka",
+        "reference": "KIP-1409",
+        "title": "Delete Partition",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1409.html",
+        "created_on": "2026-12-01T01:42:10.000Z",
+        "last_modified_on": "2026-12-02T01:55:49.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1410": {
+        "key": "kafka:kip-1410",
+        "project": "kafka",
+        "reference": "KIP-1410",
+        "title": "Mark JsonConverter as Public API",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1410.html",
+        "created_on": "2026-12-02T04:43:28.000Z",
+        "last_modified_on": "2026-12-02T05:03:24.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -33452,7 +33486,7 @@
         "state": "in progress",
         "detail_url": "https://ossip.dev/flips/FLIP-616.html",
         "created_on": "2026-10-09T13:22:33.000Z",
-        "last_modified_on": "2026-11-13T14:03:34.000Z",
+        "last_modified_on": "2026-12-01T10:38:42.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -33469,7 +33503,7 @@
         "state": "unknown",
         "detail_url": "https://ossip.dev/flips/FLIP-617.html",
         "created_on": "2026-10-10T03:33:43.000Z",
-        "last_modified_on": "2026-11-20T01:37:00.000Z",
+        "last_modified_on": "2026-12-01T01:29:15.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -45756,26 +45790,26 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-11-30T09:52:54Z",
+        "last_activity": "2026-12-02T03:12:58Z",
         "proposal_id": 154,
         "pr_number": 154,
         "vote_thread": null,
         "reviews": {
           "accepted": [
             {
-              "name": "robobario",
-              "timestamp": "2026-11-19T03:41:16Z"
+              "name": "tombentley",
+              "timestamp": "2026-12-02T03:12:57Z"
             },
             {
-              "name": "tombentley",
-              "timestamp": "2026-11-18T19:19:57Z"
+              "name": "k-wall",
+              "timestamp": "2026-12-01T18:39:48Z"
+            },
+            {
+              "name": "robobario",
+              "timestamp": "2026-11-19T03:41:16Z"
             }
           ],
           "commented": [
-            {
-              "name": "k-wall",
-              "timestamp": "2026-11-30T09:52:54Z"
-            },
             {
               "name": "MarkNSweep",
               "timestamp": "2026-11-26T15:45:41Z"
@@ -45932,6 +45966,69 @@
               "timestamp": "2026-09-30T15:30:26Z"
             }
           ],
+          "changes_requested": []
+        }
+      },
+      "kroxylicious:pr-160": {
+        "key": "kroxylicious:pr-160",
+        "project": "kroxylicious",
+        "reference": "KDP-160",
+        "title": "Proposal: applied configuration identity",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kdps/KDP-160.html",
+        "created_on": "2026-12-01T00:28:38Z",
+        "last_modified_on": null,
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": "2026-12-01T00:31:43Z",
+        "proposal_id": 160,
+        "pr_number": 160,
+        "vote_thread": null,
+        "reviews": {
+          "accepted": [],
+          "commented": [],
+          "changes_requested": []
+        }
+      },
+      "kroxylicious:pr-159": {
+        "key": "kroxylicious:pr-159",
+        "project": "kroxylicious",
+        "reference": "KDP-159",
+        "title": "Proposal: controlled drain and shutdown",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kdps/KDP-159.html",
+        "created_on": "2026-12-01T00:28:35Z",
+        "last_modified_on": null,
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": "2026-12-01T00:31:34Z",
+        "proposal_id": 159,
+        "pr_number": 159,
+        "vote_thread": null,
+        "reviews": {
+          "accepted": [],
+          "commented": [],
+          "changes_requested": []
+        }
+      },
+      "kroxylicious:pr-158": {
+        "key": "kroxylicious:pr-158",
+        "project": "kroxylicious",
+        "reference": "KDP-158",
+        "title": "Proposal: readiness and health signalling",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kdps/KDP-158.html",
+        "created_on": "2026-12-01T00:28:33Z",
+        "last_modified_on": null,
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": "2026-12-01T00:31:25Z",
+        "proposal_id": 158,
+        "pr_number": 158,
+        "vote_thread": null,
+        "reviews": {
+          "accepted": [],
+          "commented": [],
           "changes_requested": []
         }
       }
