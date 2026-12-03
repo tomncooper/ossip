@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-02T07:08:42+00:00",
+  "last_run": "2026-12-03T11:52:45+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -22043,13 +22043,13 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1342.html",
         "created_on": "2026-05-16T10:20:26.000Z",
-        "last_modified_on": "2026-10-06T09:12:04.000Z",
+        "last_modified_on": "2026-12-02T16:45:32.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
         "proposal_id": null,
         "pr_number": null,
-        "vote_thread": null,
+        "vote_thread": "https://lists.apache.org/thread/3d3fydyolfploszc6nfc3jtfvwgstk9q",
         "reviews": null
       },
       "kafka:kip-1343": {
@@ -22842,13 +22842,13 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1390.html",
         "created_on": "2026-10-31T15:55:26.000Z",
-        "last_modified_on": "2026-11-24T17:47:19.000Z",
+        "last_modified_on": "2026-12-02T16:47:49.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
         "proposal_id": null,
         "pr_number": null,
-        "vote_thread": null,
+        "vote_thread": "https://lists.apache.org/thread/cf79t6dpwcjgxz5h1sx3zo1pgoxpqo4d",
         "reviews": null
       },
       "kafka:kip-1391": {
@@ -22927,7 +22927,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1395.html",
         "created_on": "2026-11-11T16:37:39.000Z",
-        "last_modified_on": "2026-11-30T15:16:08.000Z",
+        "last_modified_on": "2026-12-02T17:41:18.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23029,7 +23029,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1401.html",
         "created_on": "2026-11-20T16:29:45.000Z",
-        "last_modified_on": "2026-12-01T22:38:00.000Z",
+        "last_modified_on": "2026-12-02T14:18:14.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23063,7 +23063,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1403.html",
         "created_on": "2026-11-23T21:56:34.000Z",
-        "last_modified_on": "2026-11-24T16:09:35.000Z",
+        "last_modified_on": "2026-12-02T22:58:09.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23114,7 +23114,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1407.html",
         "created_on": "2026-11-27T04:22:18.000Z",
-        "last_modified_on": "2026-12-01T22:54:28.000Z",
+        "last_modified_on": "2026-12-03T05:41:05.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23148,7 +23148,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1409.html",
         "created_on": "2026-12-01T01:42:10.000Z",
-        "last_modified_on": "2026-12-02T01:55:49.000Z",
+        "last_modified_on": "2026-12-03T09:12:19.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23165,7 +23165,41 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1410.html",
         "created_on": "2026-12-02T04:43:28.000Z",
-        "last_modified_on": "2026-12-02T05:03:24.000Z",
+        "last_modified_on": "2026-12-03T04:33:54.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1411": {
+        "key": "kafka:kip-1411",
+        "project": "kafka",
+        "reference": "KIP-1411",
+        "title": "Support Infinite Retention for Consumer Group Offsets",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1411.html",
+        "created_on": "2026-04-16T15:55:36.000Z",
+        "last_modified_on": "2026-12-02T17:00:06.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1412": {
+        "key": "kafka:kip-1412",
+        "project": "kafka",
+        "reference": "KIP-1412",
+        "title": "Per member authorization of regular expression subscriptions",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1412.html",
+        "created_on": "2026-12-02T19:27:29.000Z",
+        "last_modified_on": "2026-12-02T23:16:59.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -45730,13 +45764,18 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-11-12T23:40:54Z",
+        "last_activity": "2026-12-03T08:43:08Z",
         "proposal_id": 153,
         "pr_number": 153,
         "vote_thread": null,
         "reviews": {
           "accepted": [],
-          "commented": [],
+          "commented": [
+            {
+              "name": "k-wall",
+              "timestamp": "2026-12-03T08:43:08Z"
+            }
+          ],
           "changes_requested": []
         }
       },
@@ -45774,45 +45813,6 @@
             {
               "name": "SamBarker",
               "timestamp": "2026-10-14T03:41:16Z"
-            }
-          ],
-          "changes_requested": []
-        }
-      },
-      "kroxylicious:pr-154": {
-        "key": "kroxylicious:pr-154",
-        "project": "kroxylicious",
-        "reference": "KDP-154",
-        "title": "Add proposal: metrics for negotiated TLS parameters",
-        "state": "under discussion",
-        "detail_url": "https://ossip.dev/kdps/KDP-154.html",
-        "created_on": "2026-11-17",
-        "last_modified_on": null,
-        "merged_on": null,
-        "closed_on": null,
-        "last_activity": "2026-12-02T03:12:58Z",
-        "proposal_id": 154,
-        "pr_number": 154,
-        "vote_thread": null,
-        "reviews": {
-          "accepted": [
-            {
-              "name": "tombentley",
-              "timestamp": "2026-12-02T03:12:57Z"
-            },
-            {
-              "name": "k-wall",
-              "timestamp": "2026-12-01T18:39:48Z"
-            },
-            {
-              "name": "robobario",
-              "timestamp": "2026-11-19T03:41:16Z"
-            }
-          ],
-          "commented": [
-            {
-              "name": "MarkNSweep",
-              "timestamp": "2026-11-26T15:45:41Z"
             }
           ],
           "changes_requested": []
@@ -45980,13 +45980,18 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-01T00:31:43Z",
+        "last_activity": "2026-12-03T07:41:53Z",
         "proposal_id": 160,
         "pr_number": 160,
         "vote_thread": null,
         "reviews": {
           "accepted": [],
-          "commented": [],
+          "commented": [
+            {
+              "name": "k-wall",
+              "timestamp": "2026-12-03T07:41:53Z"
+            }
+          ],
           "changes_requested": []
         }
       },
@@ -46001,7 +46006,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-01T00:31:34Z",
+        "last_activity": "2026-12-02T21:57:29Z",
         "proposal_id": 159,
         "pr_number": 159,
         "vote_thread": null,
@@ -46022,13 +46027,61 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-01T00:31:25Z",
+        "last_activity": "2026-12-02T21:57:18Z",
         "proposal_id": 158,
         "pr_number": 158,
         "vote_thread": null,
         "reviews": {
           "accepted": [],
-          "commented": [],
+          "commented": [
+            {
+              "name": "MarkNSweep",
+              "timestamp": "2026-12-02T15:37:07Z"
+            }
+          ],
+          "changes_requested": []
+        }
+      },
+      "kroxylicious:pr-154": {
+        "key": "kroxylicious:pr-154",
+        "project": "kroxylicious",
+        "reference": "KDP-154",
+        "title": "Metrics for negotiated TLS parameters",
+        "state": "accepted",
+        "detail_url": "https://ossip.dev/kdps/KDP-154.html",
+        "created_on": "2026-11-17T22:19:51Z",
+        "last_modified_on": null,
+        "merged_on": "2026-12-02T20:22:29Z",
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": 154,
+        "pr_number": 154,
+        "vote_thread": null,
+        "reviews": {
+          "accepted": [
+            {
+              "name": "tombentley",
+              "timestamp": "2026-12-02T03:12:57Z"
+            },
+            {
+              "name": "k-wall",
+              "timestamp": "2026-12-01T18:39:48Z"
+            },
+            {
+              "name": "robobario",
+              "timestamp": "2026-11-19T03:41:16Z"
+            }
+          ],
+          "commented": [
+            {
+              "name": "shadowpgp",
+              "timestamp": "2026-12-03T07:49:46Z"
+            },
+            {
+              "name": "MarkNSweep",
+              "timestamp": "2026-11-26T15:45:41Z"
+            }
+          ],
           "changes_requested": []
         }
       }
