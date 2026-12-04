@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-03T11:52:45+00:00",
+  "last_run": "2026-12-04T18:15:05+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -22601,10 +22601,10 @@
         "project": "kafka",
         "reference": "KIP-1376",
         "title": "Support setting TLS named groups",
-        "state": "under discussion",
+        "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1376.html",
         "created_on": "2026-09-14T15:34:56.000Z",
-        "last_modified_on": "2026-10-19T11:09:45.000Z",
+        "last_modified_on": "2026-12-04T15:28:01.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22944,7 +22944,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1396.html",
         "created_on": "2026-11-12T09:21:05.000Z",
-        "last_modified_on": "2026-11-13T14:41:29.000Z",
+        "last_modified_on": "2026-12-03T14:50:09.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22995,7 +22995,7 @@
         "state": "unknown",
         "detail_url": "https://ossip.dev/kips/KIP-1399.html",
         "created_on": "2026-11-18T13:49:11.000Z",
-        "last_modified_on": "2026-11-24T23:58:11.000Z",
+        "last_modified_on": "2026-12-03T16:04:12.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23200,6 +23200,57 @@
         "detail_url": "https://ossip.dev/kips/KIP-1412.html",
         "created_on": "2026-12-02T19:27:29.000Z",
         "last_modified_on": "2026-12-02T23:16:59.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1414": {
+        "key": "kafka:kip-1414",
+        "project": "kafka",
+        "reference": "KIP-1414",
+        "title": "Key-Based Ordering for Share Groups",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1414.html",
+        "created_on": "2026-12-03T13:17:31.000Z",
+        "last_modified_on": "2026-12-03T13:55:14.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1413": {
+        "key": "kafka:kip-1413",
+        "project": "kafka",
+        "reference": "KIP-1413",
+        "title": "RecordBatch version 3",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1413.html",
+        "created_on": "2026-12-03T13:53:54.000Z",
+        "last_modified_on": "2026-12-03T13:56:42.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1415": {
+        "key": "kafka:kip-1415",
+        "project": "kafka",
+        "reference": "KIP-1415",
+        "title": "Symmetric reconciliation in the consumer and streams rebalance protocols",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1415.html",
+        "created_on": "2026-12-03T14:45:50.000Z",
+        "last_modified_on": "2026-12-04T16:58:43.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -33520,7 +33571,7 @@
         "state": "in progress",
         "detail_url": "https://ossip.dev/flips/FLIP-616.html",
         "created_on": "2026-10-09T13:22:33.000Z",
-        "last_modified_on": "2026-12-01T10:38:42.000Z",
+        "last_modified_on": "2026-12-03T12:10:29.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -33537,7 +33588,7 @@
         "state": "unknown",
         "detail_url": "https://ossip.dev/flips/FLIP-617.html",
         "created_on": "2026-10-10T03:33:43.000Z",
-        "last_modified_on": "2026-12-01T01:29:15.000Z",
+        "last_modified_on": "2026-12-04T03:36:56.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -43273,14 +43324,14 @@
         "key": "strimzi:pr-253",
         "project": "strimzi",
         "reference": "SIP-PR-253",
-        "title": "Availability recheck delay for Kafka node restarts",
+        "title": "Post-restart delay for Kafka node restarts",
         "state": "under discussion",
         "detail_url": "https://ossip.dev/sips/SIP-PR-253.html",
         "created_on": "2026-10-15",
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-11-19T17:31:17Z",
+        "last_activity": "2026-12-03T22:21:38Z",
         "proposal_id": null,
         "pr_number": 253,
         "vote_thread": null,
@@ -43289,11 +43340,11 @@
           "commented": [
             {
               "name": "katheris",
-              "timestamp": "2026-11-19T17:31:17Z"
+              "timestamp": "2026-12-03T17:21:14Z"
             },
             {
               "name": "scholzj",
-              "timestamp": "2026-11-18T20:47:52Z"
+              "timestamp": "2026-11-26T16:55:23Z"
             },
             {
               "name": "tinaselenge",
@@ -43578,41 +43629,6 @@
           "changes_requested": []
         }
       },
-      "strimzi:pr-260": {
-        "key": "strimzi:pr-260",
-        "project": "strimzi",
-        "reference": "SIP-PR-260",
-        "title": "Add proposal to remove support for PKCS12 certificates",
-        "state": "under discussion",
-        "detail_url": "https://ossip.dev/sips/SIP-PR-260.html",
-        "created_on": "2026-11-09",
-        "last_modified_on": null,
-        "merged_on": null,
-        "closed_on": null,
-        "last_activity": "2026-11-17T13:28:51Z",
-        "proposal_id": null,
-        "pr_number": 260,
-        "vote_thread": null,
-        "reviews": {
-          "accepted": [
-            {
-              "name": "tinaselenge",
-              "timestamp": "2026-11-16T15:17:22Z"
-            },
-            {
-              "name": "ppatierno",
-              "timestamp": "2026-11-10T21:17:28Z"
-            }
-          ],
-          "commented": [
-            {
-              "name": "scholzj",
-              "timestamp": "2026-11-09T19:38:08Z"
-            }
-          ],
-          "changes_requested": []
-        }
-      },
       "strimzi:pr-255": {
         "key": "strimzi:pr-255",
         "project": "strimzi",
@@ -43752,6 +43768,40 @@
             {
               "name": "tombentley",
               "timestamp": "2020-06-04T07:34:03Z"
+            }
+          ],
+          "commented": [],
+          "changes_requested": []
+        }
+      },
+      "strimzi:pr-260": {
+        "key": "strimzi:pr-260",
+        "project": "strimzi",
+        "reference": "SIP-163",
+        "title": "Remove support for PKCS12 certificates",
+        "state": "accepted",
+        "detail_url": "https://ossip.dev/sips/SIP-163.html",
+        "created_on": "2026-11-09T14:53:29Z",
+        "last_modified_on": null,
+        "merged_on": "2026-12-03T18:39:48Z",
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": 163,
+        "pr_number": 260,
+        "vote_thread": null,
+        "reviews": {
+          "accepted": [
+            {
+              "name": "scholzj",
+              "timestamp": "2026-11-26T09:45:53Z"
+            },
+            {
+              "name": "tinaselenge",
+              "timestamp": "2026-11-16T15:17:22Z"
+            },
+            {
+              "name": "ppatierno",
+              "timestamp": "2026-11-10T21:17:28Z"
             }
           ],
           "commented": [],
@@ -45973,20 +46023,24 @@
         "key": "kroxylicious:pr-160",
         "project": "kroxylicious",
         "reference": "KDP-160",
-        "title": "Proposal: applied configuration identity",
+        "title": "Proposal: configuration identity",
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kdps/KDP-160.html",
         "created_on": "2026-12-01T00:28:38Z",
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-03T07:41:53Z",
+        "last_activity": "2026-12-03T22:23:31Z",
         "proposal_id": 160,
         "pr_number": 160,
         "vote_thread": null,
         "reviews": {
           "accepted": [],
           "commented": [
+            {
+              "name": "MarkNSweep",
+              "timestamp": "2026-12-03T15:17:57Z"
+            },
             {
               "name": "k-wall",
               "timestamp": "2026-12-03T07:41:53Z"
@@ -46006,7 +46060,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-02T21:57:29Z",
+        "last_activity": "2026-12-03T22:22:58Z",
         "proposal_id": 159,
         "pr_number": 159,
         "vote_thread": null,
@@ -46027,7 +46081,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-02T21:57:18Z",
+        "last_activity": "2026-12-03T22:22:56Z",
         "proposal_id": 158,
         "pr_number": 158,
         "vote_thread": null,
@@ -46036,7 +46090,7 @@
           "commented": [
             {
               "name": "MarkNSweep",
-              "timestamp": "2026-12-02T15:37:07Z"
+              "timestamp": "2026-12-03T15:32:33Z"
             }
           ],
           "changes_requested": []

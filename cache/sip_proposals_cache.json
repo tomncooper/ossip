@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T11:52:34Z",
+  "last_updated": "2026-12-04T18:14:57Z",
   "proposals": {
     "pr-203": {
       "pr_number": 203,
@@ -10733,7 +10733,7 @@
     "pr-253": {
       "pr_number": 253,
       "pr_url": "https://github.com/strimzi/proposals/pull/253",
-      "title": "Availability recheck delay for Kafka node restarts",
+      "title": "Post-restart delay for Kafka node restarts",
       "created_by": "acgtun",
       "authors": [
         "acgtun"
@@ -10746,11 +10746,11 @@
         "commented": [
           {
             "name": "katheris",
-            "timestamp": "2026-11-19T17:31:17Z"
+            "timestamp": "2026-12-03T17:21:14Z"
           },
           {
             "name": "scholzj",
-            "timestamp": "2026-11-18T20:47:52Z"
+            "timestamp": "2026-11-26T16:55:23Z"
           },
           {
             "name": "tinaselenge",
@@ -10763,7 +10763,7 @@
         ],
         "changes_requested": []
       },
-      "last_activity": "2026-11-19T17:31:17Z",
+      "last_activity": "2026-12-03T22:21:38Z",
       "activity_status": "green",
       "last_activity_age": "0 days",
       "amendments": [],
@@ -11075,43 +11075,6 @@
       "frozen": false,
       "id": null
     },
-    "pr-260": {
-      "pr_number": 260,
-      "pr_url": "https://github.com/strimzi/proposals/pull/260",
-      "title": "Add proposal to remove support for PKCS12 certificates",
-      "created_by": "katheris",
-      "authors": [
-        "katheris"
-      ],
-      "created_on": "2026-11-09",
-      "state": "under discussion",
-      "web_url": "https://github.com/strimzi/proposals/pull/260",
-      "reviews": {
-        "accepted": [
-          {
-            "name": "tinaselenge",
-            "timestamp": "2026-11-16T15:17:22Z"
-          },
-          {
-            "name": "ppatierno",
-            "timestamp": "2026-11-10T21:17:28Z"
-          }
-        ],
-        "commented": [
-          {
-            "name": "scholzj",
-            "timestamp": "2026-11-09T19:38:08Z"
-          }
-        ],
-        "changes_requested": []
-      },
-      "last_activity": "2026-11-17T13:28:51Z",
-      "activity_status": "green",
-      "last_activity_age": "0 days",
-      "amendments": [],
-      "frozen": false,
-      "id": null
-    },
     "162": {
       "pr_number": 255,
       "pr_url": "https://github.com/strimzi/proposals/pull/255",
@@ -11281,6 +11244,47 @@
         "changes_requested": []
       },
       "created_at": "2020-06-03T20:03:33Z"
+    },
+    "163": {
+      "pr_number": 260,
+      "pr_url": "https://github.com/strimzi/proposals/pull/260",
+      "title": "Remove support for PKCS12 certificates",
+      "created_by": "katheris",
+      "authors": [
+        "katheris"
+      ],
+      "created_on": "2026-11-09",
+      "state": "accepted",
+      "web_url": "https://github.com/strimzi/proposals/blob/main/163-remove-support-for-pkcs12-certificates.md",
+      "reviews": {
+        "accepted": [
+          {
+            "name": "scholzj",
+            "timestamp": "2026-11-26T09:45:53Z"
+          },
+          {
+            "name": "tinaselenge",
+            "timestamp": "2026-11-16T15:17:22Z"
+          },
+          {
+            "name": "ppatierno",
+            "timestamp": "2026-11-10T21:17:28Z"
+          }
+        ],
+        "commented": [],
+        "changes_requested": []
+      },
+      "last_activity": null,
+      "activity_status": null,
+      "last_activity_age": null,
+      "amendments": [],
+      "frozen": true,
+      "id": 163,
+      "key": "163",
+      "created_at": "2026-11-09T14:53:29Z",
+      "merged_on": "2026-12-03T18:39:48Z",
+      "last_modified_on": "2026-12-03T18:39:48Z",
+      "file_path": "163-remove-support-for-pkcs12-certificates.md"
     }
   },
   "pr_index": {
@@ -58702,31 +58706,32 @@
       "proposal_key": "pr-253",
       "files": [
         {
-          "sha": "b2058659791ac27fda888c7e74f6e2723b4fdbd6",
-          "filename": "163-kafka-availability-recheck-delay.md",
+          "sha": "8dd0629a28c1aa0ac63b0a055910a7a5e3cc4837",
+          "filename": "165-post-kafka-restart-delay.md",
           "status": "added",
-          "additions": 175,
+          "additions": 159,
           "deletions": 0,
-          "changes": 175,
-          "blob_url": "https://github.com/strimzi/proposals/blob/584c9aeef067ec62551af925ee2d3b9dcbb48d0b/163-kafka-availability-recheck-delay.md",
-          "raw_url": "https://github.com/strimzi/proposals/raw/584c9aeef067ec62551af925ee2d3b9dcbb48d0b/163-kafka-availability-recheck-delay.md",
-          "contents_url": "https://api.github.com/repos/strimzi/proposals/contents/163-kafka-availability-recheck-delay.md?ref=584c9aeef067ec62551af925ee2d3b9dcbb48d0b",
-          "patch": "@@ -0,0 +1,175 @@\n+# Availability recheck delay for Kafka node restarts\n+\n+This proposal adds an optional recheck to the availability check that the Cluster Operator runs before restarting a Kafka node.\n+With a recheck delay set, the check has to pass, and pass again after the delay, before the node is restarted.\n+This avoids restarting a node while another node that has just rejoined the in-sync replicas might still drop out.\n+The delay is set with a Cluster Operator environment variable or a `Kafka` resource annotation, and is off by default.\n+\n+## Current situation\n+\n+The `KafkaRoller` performs rolling updates of Kafka nodes, one node at a time, on a thread of its own.\n+Before a restart, it checks that no partition with a replica on the node would drop below `min.insync.replicas`, and for a controller, that the quorum would stay available.\n+If the check fails, it retries with an exponential backoff, and the rolling update fails after 10 attempts.\n+After a restart, it waits for the pod to become ready and moves on to the next node.\n+A ready pod means that the broker is running, not that it is back in the in-sync replicas.\n+\n+The check is a point-in-time check, so the next node is often restarted within seconds of the previous node rejoining the in-sync replicas.\n+\n+## Motivation\n+\n+A node that has just rejoined the in-sync replicas can drop out again shortly afterwards, for example because of a slow disk.\n+If it drops out while the next node is down, partitions with replicas on both nodes fall below `min.insync.replicas`, and producers using `acks=all` get `NOT_ENOUGH_REPLICAS`.\n+\n+This happened during a Kubernetes node upgrade, on a cluster with a replication factor of 3 and `min.insync.replicas=2`.\n+Two Kubernetes nodes hosting brokers A and B were drained at the same time, and the Strimzi Drain Cleaner annotated both pods for a restart:\n+\n+1. The `KafkaRoller` restarted A.\n+2. A became ready and rejoined the in-sync replicas.\n+3. About 10 seconds later, the check for B passed, because A was back in the in-sync replicas, and the `KafkaRoller` restarted B.\n+4. About 20 seconds after that, A stopped responding because of a slow disk, and the controller fenced it.\n+5. With A fenced and B restarting, partitions with replicas on both fell below `min.insync.replicas`, and producers failed for a few minutes.\n+\n+With a 60-second recheck delay, the recheck for B would have run after A was fenced, and B would have stayed up.\n+\n+## Proposal\n+\n+### Behaviour\n+\n+With a recheck delay greater than zero, the availability check works as follows:\n+\n+1. It runs the existing check, as today.\n+2. If the check passes, it waits for the recheck delay.\n+3. It runs the existing check again.\n+4. If both pass, the node is restarted as today.\n+\n+If either check fails, the availability check fails, and the `KafkaRoller` retries with the existing backoff, starting again from the first check.\n+\n+![Availability check with a recheck delay](./images/163-kafka-availability-recheck-delay.png)\n+\n+The recheck covers the same partitions as the first check, so it fails if a replica on another node dropped out during the wait.\n+Controllers recheck the quorum, and nodes with both roles recheck both.\n+A replica that drops out and rejoins within the wait is not detected.\n+\n+### When it waits\n+\n+The wait is part of the check, so no state is kept, and only one node waits at a time.\n+\n+Each restart comes at least one delay after the previous node became ready, which also spaces out the leadership changes that clients see.\n+Some partitions may have replicas on both nodes and a replication factor of `min.insync.replicas` + 1, as in the incident.\n+For them, the first check fails until the previous node rejoins the in-sync replicas.\n+The wait then starts only once that node has rejoined.\n+\n+The first restart of a rolling update waits too, because the check cannot tell whether a node has just rejoined.\n+Nothing waits after the last restart, and a restart in a later reconciliation, or after the Cluster Operator restarts, is rechecked the same way.\n+\n+The check always passes for a single controller and for partitions whose replication factor is not above `min.insync.replicas`.\n+For those, the recheck adds only the delay.\n+\n+### Scope\n+\n+The recheck applies to every normal restart, such as for upgrades, configuration changes, CA renewals, and the Strimzi Drain Cleaner.\n+\n+A node that only needs a dynamic reconfiguration keeps the single check, because a reconfiguration does not take the node offline.\n+If the dynamic update fails and the node is restarted instead, it is rechecked before the restart.\n+\n+Restarts that skip the check today are not delayed, such as those of stuck pods and of nodes that do not respond to the Kafka Admin API.\n+Force-rolls after the retries are exhausted keep the single check.\n+Pods deleted outside the Cluster Operator are not covered.\n+\n+### Effect on reconciliations\n+\n+A failed recheck uses one of the 10 attempts.\n+If the recheck keeps failing, a node waits for 10 delays plus about 2 minutes of backoff before the rolling update fails, instead of about 2 minutes today.\n+\n+The wait blocks the cluster's `KafkaRoller` thread, as waiting for pod readiness already does.\n+This thread is not a Vert.x thread, and a non-blocking wait would let the `KafkaRoller` restart another node during the wait.\n+The `Kafka` resource stays locked meanwhile, so its other reconciliations are retried later, and other clusters are not affected.\n+Pausing reconciliation does not interrupt a wait that has started, as for any step of a rolling update.\n+Drain timeouts must allow for one delay per restart, because a drain tool that deletes a pod after its own timeout skips the check.\n+\n+### Configuration\n+\n+| Property | Environment variable | Annotation |\n+|:---------|:---------------------|:-----------|\n+| Name | `STRIMZI_KAFKA_AVAILABILITY_RECHECK_DELAY_MS` | `strimzi.io/kafka-availability-recheck-delay-ms` |\n+| Set on | Cluster Operator | `Kafka` resource |\n+| Applies to | All `Kafka` clusters | That cluster |\n+| Value | Milliseconds, default `0` | Milliseconds, unset by default |\n+\n+The annotation overrides the environment variable, and a value of `0` or less disables the recheck.\n+An annotation value that is not an integer is ignored with a warning.\n+A change to the annotation applies from the next reconciliation.\n+\n+The delay cannot be longer than `STRIMZI_OPERATION_TIMEOUT_MS`, so a mistyped value cannot hold a reconciliation for hours.\n+A higher environment variable stops the Cluster Operator from starting, and a higher annotation is capped with a warning.\n+\n+The names follow `STRIMZI_OPERATION_TIMEOUT_MS`, and include `kafka` because they apply only to Kafka nodes.\n+The environment variable suits node upgrades, which drain nodes under every cluster, and the annotation enables the recheck only where needed.\n+\n+### Implementation\n+\n+- `ClusterOperatorConfig` adds the environment variable, validated against `STRIMZI_OPERATION_TIMEOUT_MS`.\n+- `ResourceAnnotations` in the `api` module adds the annotation.\n+- `KafkaReconciler` and `CaReconciler`, which create the `KafkaRoller`, resolve the delay and pass it to its constructor.\n+- In `KafkaRoller.restartIfNecessary`, the `canRoll` call checks, waits, and checks again when the node needs a restart.\n+  The `canRoll` call before a force-roll is unchanged.\n+  Each check keeps its existing 60-second timeout, so the delay does not count against it.\n+  If the Cluster Operator stops during the wait, the node is not restarted, and the next reconciliation starts again from the first check.\n+- If the node only needs a dynamic reconfiguration, `canRoll` runs a single check, and a fallback restart is rechecked.\n+- The `KafkaRoller` logs at `INFO` level when it starts a wait and when a recheck fails.\n+\n+The environment variable is implemented in [PR #13212 in strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator/pull/13212), which will be updated to this design.\n+\n+## Testing strategy\n+\n+Unit tests cover the behaviour, since timing-based system tests would be slow and flaky.\n+\n+- `KafkaRollerTest` scripts the check results through `TestingKafkaRoller`, which already overrides `availability` and `quorumCheck`.\n+  It also overrides the wait, so that no test sleeps, and covers that:\n+  - A node is restarted only when both checks pass, and a failed recheck retries from the first check.\n+  - The rolling update fails after 10 attempts when the recheck keeps failing.\n+  - A dynamic reconfiguration does not wait, and its fallback restart is rechecked.\n+  - Restarts of stuck or unresponsive pods and force-rolls do not wait.\n+  - The existing tests pass unchanged with no delay.\n+- `ClusterOperatorConfigTest` covers the environment variable, its default, and the cap.\n+- The `KafkaReconciler` and `CaReconciler` tests cover the annotation override, `0`, invalid values, and the cap.\n+\n+## Affected/not affected projects\n+\n+Only the Cluster Operator is affected, and its documentation is updated.\n+The Strimzi Drain Cleaner is unchanged, since it only annotates pods.\n+Kafka Connect and MirrorMaker 2 use a different roller and are not affected.\n+\n+## Compatibility\n+\n+The change is backwards compatible, since both settings default to no delay.\n+\n+## Rejected alternatives\n+\n+### Fixed delay after a restarted node becomes ready\n+\n+PR #13212 currently waits a fixed time after a restarted pod becomes ready, then checks the next node once.\n+The closed [PR #103 in strimzi/proposals](https://github.com/strimzi/proposals/pull/103) for a new `KafkaRoller` proposed the same as `postRestartDelayMs`.\n+It is the simplest option, and it would have prevented the incident above.\n+But a busy broker can take longer than the delay to catch up and rejoin the in-sync replicas.\n+The next check then passes as soon as it rejoins, and the next node is restarted with no wait.\n+The recheck starts its wait only when the check first passes, so it covers this case too.\n+A fixed delay also has to follow the last restart, to cover a restart in a later reconciliation.\n+Both options add one wait to the `KafkaRoller` thread, so the implementation cost is similar.\n+\n+### Delay outside the availability check\n+\n+Rescheduling the node for the end of the delay would avoid blocking the `KafkaRoller` thread.\n+For the same behaviour, it has to track pending delays across nodes and failed dynamic updates.\n+Since the `KafkaRoller` handles one node at a time anyway, a wait inside the check is simpler.\n+\n+### Stability window\n+\n+The check has to keep passing for a whole window, checked every 10 seconds.\n+Unlike the recheck, it also catches a replica that drops out and rejoins during the window, if it stays out for more than 10 seconds.\n+In exchange, it needs window state, a polling loop, and a describe call every 10 seconds, which is expensive on clusters with many partitions.\n+\n+### Field in the `Kafka` resource\n+\n+A field would get schema validation, but it is an API change for a setting that most clusters leave disabled.\n+The annotation can become a field later if it is widely used."
+          "changes": 159,
+          "blob_url": "https://github.com/strimzi/proposals/blob/6ea08f28bd0b90d84420481305212b0fe7432d22/165-post-kafka-restart-delay.md",
+          "raw_url": "https://github.com/strimzi/proposals/raw/6ea08f28bd0b90d84420481305212b0fe7432d22/165-post-kafka-restart-delay.md",
+          "contents_url": "https://api.github.com/repos/strimzi/proposals/contents/165-post-kafka-restart-delay.md?ref=6ea08f28bd0b90d84420481305212b0fe7432d22",
+          "patch": "@@ -0,0 +1,159 @@\n+# Post-restart delay for Kafka node restarts\n+\n+This proposal adds an optional delay that the Cluster Operator waits after a restarted Kafka node becomes ready, before it moves on to the next node.\n+It slows down rolling updates, so that clients see fewer leadership changes at once, and a restarted node has time to settle before the next node goes down.\n+The delay is set with a Cluster Operator environment variable or a `Kafka` resource annotation, and is off by default.\n+\n+## Current situation\n+\n+The `KafkaRoller` performs rolling updates of Kafka nodes, one node at a time, on a thread of its own.\n+Before a restart, it checks that no partition with a replica on the node would drop below `min.insync.replicas`, and for a controller, that the quorum would stay available.\n+If the check fails, it retries with an exponential backoff, and the rolling update fails after 10 attempts.\n+After a restart, it waits for the pod to become ready and moves on to the next node straight away.\n+A ready pod means that the broker is running, not that it is back in the in-sync replicas.\n+\n+The check is a point-in-time check, so the next node is often restarted within seconds of the previous node rejoining the in-sync replicas.\n+There is no setting to slow this down.\n+\n+## Motivation\n+\n+Users have asked for a delay between node restarts, to reduce the impact of a rolling update on clients.\n+The closed [PR #103 in strimzi/proposals](https://github.com/strimzi/proposals/pull/103) for a new `KafkaRoller` included the same delay as `postRestartDelayMs`.\n+\n+A delay also helps when a node that has just rejoined the in-sync replicas drops out again shortly afterwards, for example because of a slow disk.\n+If it drops out while the next node is down, partitions with replicas on both nodes fall below `min.insync.replicas`, and producers using `acks=all` get `NOT_ENOUGH_REPLICAS`.\n+\n+This happened during a Kubernetes node upgrade, on a cluster with a replication factor of 3 and `min.insync.replicas=2`.\n+Two Kubernetes nodes hosting brokers A and B were drained at the same time, and the Strimzi Drain Cleaner annotated both pods for a restart:\n+\n+1. The `KafkaRoller` restarted A.\n+2. A became ready and rejoined the in-sync replicas.\n+3. About 10 seconds later, the check for B passed, because A was back in the in-sync replicas, and the `KafkaRoller` restarted B.\n+4. About 20 seconds after that, A stopped responding because of a slow disk, and the controller fenced it.\n+5. With A fenced and B restarting, partitions with replicas on both fell below `min.insync.replicas`, and producers failed for a few minutes.\n+\n+With a 60-second delay, the check for B would have run after A was fenced, and B would most likely have stayed up.\n+\n+## Proposal\n+\n+### Behaviour\n+\n+With a delay greater than zero, the `KafkaRoller` waits for the delay after a restarted pod becomes ready, and then moves on to the next node.\n+The availability check for the next node runs after the wait, as today.\n+\n+![Rolling update with a post-restart delay](./images/165-post-kafka-restart-delay.svg)\n+\n+The delay applies to every node the `KafkaRoller` restarts: controllers, brokers, and nodes with both roles.\n+This covers restarts for upgrades, configuration changes, CA renewals, the `strimzi.io/manual-rolling-update` annotation, and the Strimzi Drain Cleaner, as well as forced restarts of stuck or unresponsive pods.\n+\n+The delay is not applied:\n+\n+- When a node only needs a dynamic reconfiguration, because a reconfiguration does not take the node offline.\n+- When a restarted pod does not become ready, because the rolling update fails as today.\n+- To pods deleted with the `strimzi.io/delete-pod-and-pvc` annotation, because the Cluster Operator deletes them outside the `KafkaRoller`.\n+- To pods deleted outside the Cluster Operator.\n+\n+The delay also follows the last restart of a rolling update.\n+So a restart in the next reconciliation, for example when the Strimzi Drain Cleaner annotates another pod, comes at least one delay after the previous node became ready.\n+No state is kept between nodes or reconciliations, so a wait in progress is lost if the Cluster Operator restarts.\n+\n+A fixed delay does not cover a node that takes longer than the delay to rejoin the in-sync replicas.\n+The availability check for the next node then fails, and the `KafkaRoller` retries it with the existing backoff.\n+The node is restarted at the first retry after the previous node rejoins, or the rolling update fails if all retries fail.\n+Handling this properly needs the `KafkaRoller` to consider the cluster as a whole, which is part of the planned `KafkaRoller` redesign.\n+\n+### Effect on reconciliations\n+\n+Each restart adds one delay to the rolling update, so a rolling update can run past the end of a maintenance time window.\n+\n+The wait blocks the cluster's `KafkaRoller` thread, as waiting for pod readiness already does.\n+This thread is not a Vert.x thread, and since the `KafkaRoller` queues all nodes on it, blocking is what stops the next node from starting during the wait.\n+The `Kafka` resource stays locked meanwhile, so its other reconciliations are retried later, and other clusters are not affected.\n+Pausing reconciliation does not interrupt a wait that has started, as for any step of a rolling update.\n+Drain timeouts must allow for one delay per restart, because a drain tool that deletes a pod after its own timeout skips the availability check.\n+\n+### Configuration\n+\n+| Property | Environment variable | Annotation |\n+|:---------|:---------------------|:-----------|\n+| Name | `STRIMZI_POST_KAFKA_RESTART_DELAY_MS` | `strimzi.io/post-kafka-restart-delay-ms` |\n+| Set on | Cluster Operator | `Kafka` resource |\n+| Applies to | All `Kafka` clusters | That cluster |\n+| Value | Milliseconds, default `0` | Milliseconds, unset by default |\n+\n+The annotation overrides the environment variable, and a value of `0` disables the delay.\n+An annotation value that is not a non-negative integer is ignored with a warning.\n+The annotation is read at the start of each reconciliation, so a change applies from the next reconciliation.\n+\n+The delay cannot be longer than `STRIMZI_OPERATION_TIMEOUT_MS`, so a mistyped value cannot hold a reconciliation for hours.\n+A higher or negative environment variable stops the Cluster Operator from starting, and a higher annotation is capped with a warning.\n+\n+The environment variable name was agreed in [strimzi-kafka-operator PR #13212](https://github.com/strimzi/strimzi-kafka-operator/pull/13212), and the annotation uses the same name.\n+Both include `KAFKA` because they apply only to Kafka nodes, and use milliseconds like `STRIMZI_OPERATION_TIMEOUT_MS`.\n+The environment variable suits node upgrades, which drain nodes under every cluster, and the annotation enables the delay only where needed.\n+\n+### Implementation\n+\n+- `ClusterOperatorConfig` adds the environment variable, and rejects negative values and values higher than `STRIMZI_OPERATION_TIMEOUT_MS`.\n+- `ResourceAnnotations` in the `api` module adds the annotation.\n+- `KafkaReconciler` and `CaReconciler`, which create the `KafkaRoller`, resolve the delay and pass it to its constructor.\n+- `KafkaRoller.restartAndAwaitReadiness` waits for the delay after the pod becomes ready, and logs the pod name and the delay at `INFO` level.\n+  The two `canRoll` calls are unchanged.\n+\n+[PR #13212 in strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator/pull/13212) implements this design.\n+\n+## Testing strategy\n+\n+Unit tests cover the behaviour, since timing-based system tests would be slow and flaky.\n+\n+- `KafkaRollerTest` overrides the wait in a `KafkaRoller` subclass, so that no test sleeps, and records the restarted pods at each wait.\n+  It covers that:\n+  - The delay follows every restart of controllers, brokers and combined nodes, including the last one.\n+  - A delay of `0` does not wait.\n+  - A dynamic reconfiguration does not wait.\n+  - A pod that does not become ready does not wait.\n+  - The existing tests pass unchanged with no delay.\n+- `ClusterOperatorConfigTest` covers the environment variable, its default, negative values, and the cap.\n+- `ReconcilerUtilsTest` covers the annotation override, `0`, invalid and negative values, and the cap.\n+\n+## Affected/not affected projects\n+\n+Only the Cluster Operator is affected, and its documentation is updated.\n+The Strimzi Drain Cleaner is unchanged, since it only annotates pods.\n+Kafka Connect and MirrorMaker 2 use a different roller and are not affected.\n+\n+## Compatibility\n+\n+The change is backwards compatible, since both settings default to no delay.\n+A redesigned `KafkaRoller` can keep both settings with the same meaning.\n+\n+## Rejected alternatives\n+\n+### Availability recheck after a delay\n+\n+The availability check would pass, wait for a delay, and pass again before the node is restarted.\n+Unlike a fixed delay, the wait starts only when the check first passes, so it also covers a node that takes longer than the delay to rejoin the in-sync replicas.\n+\n+It was rejected for now:\n+\n+- The second check describes the partitions again for every restart, which adds load on clusters with many partitions, for the gain of one more point-in-time sample.\n+- The `KafkaRoller` is due to be redesigned to consider the cluster as a whole rather than each node in isolation, which also allows rolling nodes in parallel ([issue #8547 in strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator/issues/8547)).\n+  It opens up better ways to keep partitions available when nodes share them, so changes aimed at a node dropping out of the in-sync replicas wait until the shape of the new `KafkaRoller` is known, rather than being designed for it now.\n+\n+If the problem is still seen with the post-restart delay, a new issue will be opened, blocked on the `KafkaRoller` redesign and prioritised once that lands.\n+\n+### Stability window\n+\n+The availability check would have to keep passing for a whole window, checked every 10 seconds.\n+It also catches a replica that drops out and rejoins during the window.\n+It was rejected for the same reasons as the recheck, and because it needs window state and a describe call every 10 seconds.\n+\n+### Rescheduling the next node instead of waiting\n+\n+Rescheduling the next node for the end of the delay would avoid blocking the `KafkaRoller` thread.\n+But it has to track pending delays across nodes, while the `KafkaRoller` handles one node at a time anyway.\n+\n+### Field in the `Kafka` resource\n+\n+A field would get schema validation, but it is an API change for a setting that most clusters leave disabled.\n+The annotation can become a field later if it is widely used."
         },
         {
-          "sha": "893789b84825f3c2bc0a15c4a6d313aacefb82d4",
-          "filename": "images/163-kafka-availability-recheck-delay.png",
+          "sha": "f6591d2ef09082c59292c64b4a8fd28b06e8ae1e",
+          "filename": "images/165-post-kafka-restart-delay.svg",
           "status": "added",
-          "additions": 0,
+          "additions": 72,
           "deletions": 0,
-          "changes": 0,
-          "blob_url": "https://github.com/strimzi/proposals/blob/584c9aeef067ec62551af925ee2d3b9dcbb48d0b/images%2F163-kafka-availability-recheck-delay.png",
-          "raw_url": "https://github.com/strimzi/proposals/raw/584c9aeef067ec62551af925ee2d3b9dcbb48d0b/images%2F163-kafka-availability-recheck-delay.png",
-          "contents_url": "https://api.github.com/repos/strimzi/proposals/contents/images%2F163-kafka-availability-recheck-delay.png?ref=584c9aeef067ec62551af925ee2d3b9dcbb48d0b"
+          "changes": 72,
+          "blob_url": "https://github.com/strimzi/proposals/blob/6ea08f28bd0b90d84420481305212b0fe7432d22/images%2F165-post-kafka-restart-delay.svg",
+          "raw_url": "https://github.com/strimzi/proposals/raw/6ea08f28bd0b90d84420481305212b0fe7432d22/images%2F165-post-kafka-restart-delay.svg",
+          "contents_url": "https://api.github.com/repos/strimzi/proposals/contents/images%2F165-post-kafka-restart-delay.svg?ref=6ea08f28bd0b90d84420481305212b0fe7432d22",
+          "patch": "@@ -0,0 +1,72 @@\n+<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1048\" height=\"336\" viewBox=\"0 0 1048 336\" font-family=\"Helvetica Neue, Helvetica, Arial, sans-serif\">\n+  <title>Rolling update with a post-restart delay</title>\n+  <desc>The KafkaRoller checks availability before restarting a node. When the check passes it restarts the node, waits until the node is ready, waits for the post-restart delay, and then moves on to the next node. When the check fails it backs off and retries, and the rolling update fails once no attempts are left.</desc>\n+\n+  <defs>\n+    <marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\">\n+      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#4b5563\"/>\n+    </marker>\n+  </defs>\n+\n+  <rect width=\"1048\" height=\"336\" fill=\"#ffffff\"/>\n+\n+  <g stroke=\"#4b5563\" stroke-width=\"1.6\" fill=\"none\" marker-end=\"url(#arrow)\">\n+    <path d=\"M 192 56 H 221\"/>\n+    <path d=\"M 408 56 H 449\"/>\n+    <path d=\"M 638 56 H 675\"/>\n+    <path d=\"M 864 56 H 901\"/>\n+    <path d=\"M 316 102 V 143\"/>\n+    <path d=\"M 316 204 V 243\"/>\n+    <path d=\"M 402 286 H 449\"/>\n+    <path d=\"M 230 286 H 108 V 87\"/>\n+  </g>\n+\n+  <g font-size=\"13\" text-anchor=\"middle\">\n+    <g>\n+      <rect x=\"24\" y=\"28\" width=\"168\" height=\"56\" rx=\"6\" fill=\"#e8eef5\" stroke=\"#4a6fa5\" stroke-width=\"1.5\"/>\n+      <text x=\"108\" y=\"61\" fill=\"#1f3353\">Node needs a restart</text>\n+    </g>\n+\n+    <g>\n+      <polygon points=\"316,10 408,56 316,102 224,56\" fill=\"#ece8f6\" stroke=\"#6b4fa8\" stroke-width=\"1.5\"/>\n+      <text x=\"316\" y=\"53\" fill=\"#33255c\"><tspan x=\"316\">Availability</tspan><tspan x=\"316\" dy=\"16\">check passes?</tspan></text>\n+    </g>\n+\n+    <g>\n+      <rect x=\"452\" y=\"28\" width=\"186\" height=\"56\" rx=\"6\" fill=\"#e6f4ea\" stroke=\"#2f7d4f\" stroke-width=\"1.5\"/>\n+      <text x=\"545\" y=\"53\" fill=\"#1d4a30\"><tspan x=\"545\">Restart the node and</tspan><tspan x=\"545\" dy=\"16\">wait until it is ready</tspan></text>\n+    </g>\n+\n+    <g>\n+      <rect x=\"678\" y=\"28\" width=\"186\" height=\"56\" rx=\"6\" fill=\"#fff3e0\" stroke=\"#e08a2e\" stroke-width=\"2\"/>\n+      <text x=\"771\" y=\"53\" fill=\"#7a4a06\"><tspan x=\"771\"><tspan font-weight=\"700\">New:</tspan> wait for the</tspan><tspan x=\"771\" dy=\"16\">post-restart delay</tspan></text>\n+    </g>\n+\n+    <g>\n+      <rect x=\"904\" y=\"28\" width=\"120\" height=\"56\" rx=\"6\" fill=\"#f3f4f6\" stroke=\"#6b7280\" stroke-width=\"1.5\"/>\n+      <text x=\"964\" y=\"61\" fill=\"#374151\">Next node</text>\n+    </g>\n+\n+    <g>\n+      <rect x=\"223\" y=\"146\" width=\"186\" height=\"58\" rx=\"6\" fill=\"#eef1f4\" stroke=\"#6b7a8f\" stroke-width=\"1.5\"/>\n+      <text x=\"316\" y=\"172\" fill=\"#33414f\"><tspan x=\"316\">Back off and retry,</tspan><tspan x=\"316\" dy=\"16\">as today (10 attempts)</tspan></text>\n+    </g>\n+\n+    <g>\n+      <polygon points=\"316,246 402,286 316,326 230,286\" fill=\"#ece8f6\" stroke=\"#6b4fa8\" stroke-width=\"1.5\"/>\n+      <text x=\"316\" y=\"291\" fill=\"#33255c\">Attempts left?</text>\n+    </g>\n+\n+    <g>\n+      <rect x=\"452\" y=\"258\" width=\"186\" height=\"56\" rx=\"6\" fill=\"#fdecea\" stroke=\"#c0392b\" stroke-width=\"1.5\"/>\n+      <text x=\"545\" y=\"283\" fill=\"#8c2419\"><tspan x=\"545\">Rolling update fails,</tspan><tspan x=\"545\" dy=\"16\">as today</tspan></text>\n+    </g>\n+  </g>\n+\n+  <g font-size=\"12\" fill=\"#4b5563\">\n+    <text x=\"428\" y=\"46\" text-anchor=\"middle\">yes</text>\n+    <text x=\"326\" y=\"128\">no</text>\n+    <text x=\"425\" y=\"276\" text-anchor=\"middle\">no</text>\n+    <text x=\"172\" y=\"276\" text-anchor=\"middle\">yes</text>\n+  </g>\n+</svg>"
         }
       ],
-      "updated_at": "2026-11-19T17:31:17Z",
-      "head_sha": "584c9aeef067ec62551af925ee2d3b9dcbb48d0b",
+      "updated_at": "2026-12-03T22:21:38Z",
+      "head_sha": "6ea08f28bd0b90d84420481305212b0fe7432d22",
       "frozen": false,
       "reviews_snapshot": [
         {
@@ -58829,6 +58834,30 @@
         {
           "name": "katheris",
           "timestamp": "2026-11-19T17:31:17Z"
+        },
+        {
+          "name": "acgtun",
+          "timestamp": "2026-11-20T05:33:51Z"
+        },
+        {
+          "name": "scholzj",
+          "timestamp": "2026-11-26T16:55:23Z"
+        },
+        {
+          "name": "acgtun",
+          "timestamp": "2026-12-01T06:01:14Z"
+        },
+        {
+          "name": "katheris",
+          "timestamp": "2026-12-03T17:21:14Z"
+        },
+        {
+          "name": "acgtun",
+          "timestamp": "2026-12-03T18:49:24Z"
+        },
+        {
+          "name": "acgtun",
+          "timestamp": "2026-12-03T22:21:38Z"
         }
       ],
       "snapshots_fetched": true
@@ -59271,9 +59300,9 @@
       "snapshots_fetched": true
     },
     "260": {
-      "state": "open",
+      "state": "merged",
       "classification": "proposal",
-      "proposal_key": "pr-260",
+      "proposal_key": "163",
       "files": [
         {
           "sha": "e68874d060da641c8bdf0e2af78f1268d0b657d8",
@@ -59288,9 +59317,9 @@
           "patch": "@@ -0,0 +1,53 @@\n+# Remove support for PKCS12 certificates\n+\n+The support for generating PKCS12 format certificates in the CA and KafkaUser Secrets will be removed from Strimzi.\n+\n+## Current situation\n+\n+Strimzi uses PEM format certificates for all internal communications.\n+The only exception is Cruise Control which has an [open issue](https://github.com/strimzi/strimzi-kafka-operator/issues/12606) to move away from PKCS12.\n+As a community we have also [pushed back](https://github.com/strimzi/kafka-access-operator/issues/81) on requests to add PKCS12 support to new components such as Access Operator.\n+\n+In the CA and KafkaUser Secret resources, Strimzi generates an additional PKCS12 file and related password. \n+This is only generated if the environment variable `STRIMZI_PKCS12_KEYSTORE_GENERATION` on the cluster operator is set to true, which is currently the default value.\n+\n+Based on some discussion during a community call in the [1.3.0 release](https://github.com/strimzi/strimzi-kafka-operator/releases/tag/1.3.0) the support for PKCS12 has been declared as deprecated.\n+However, the deprecation does not specify when the env var will be set to false, and when/if it will be removed.\n+\n+## Motivation\n+\n+Java-based Apache Kafka clients have supported using PEM certificates directly for some time, and as a result Strimzi has been moving away from PKCS12 format certificates. \n+To this end [proposal 141](141-make-PKCS12-stores-in-CA-and-user-secrets-optional.md) introduced an env var to turn off the generation of PKCS12 certificates, and based on the discussion \n+on the [community call on September 13th 2026](https://youtu.be/eyZpjVnTzQI?si=UmZMn_T4Or9LX1_1&t=188) there seems to be consensus that it is the right time to fully remove support.\n+\n+## Proposal\n+\n+The env var `STRIMZI_PKCS12_KEYSTORE_GENERATION` will be set to false by default in the 1.5.0 release of Strimzi. \n+This is two releases after it was announced as deprecated.\n+\n+The env var and any related code will be removed two releases later, in the 1.7.0 release.\n+\n+## Affected/not affected projects\n+\n+This affects the cluster operator and the user operator.\n+\n+The Cruise Control component is the only one that hasn't been fully moved to use PEM files. \n+However, the generation of the PKCS12 files is done in a script in the container on startup. \n+This means we can safely remove any PKCS12 code from the cluster-operator certificate generation without affecting Cruise Control's use of PKCS12 certificates.\n+\n+## Compatibility\n+\n+These are breaking changes since files that users might be relying on will be removed from the relevant Secrets.\n+\n+## Rejected alternatives\n+\n+### Keep the env var as is\n+\n+Leaving the default value as true means that PKCS12 files are being issued even if they are not used. \n+This is unnecessary since most users are expected to have moved to PEM format certificates at this time.\n+\n+### Leave the env var indefinitely\n+\n+Rather than removing the env var, we could change the default to false and leave it there indefinitely. \n+This would allow users to still make use of PKCS12 if they wish to, however it means the added overhead of generating and testing the code paths. \n+It is unclear how many users are still using PKCS12 and cannot move to PEM, so we need more confirmation that this is needed to adopt this approach."
         }
       ],
-      "updated_at": "2026-11-17T13:28:51Z",
-      "head_sha": "626fed45b2f72efadce0a6e6b423af83fdce0072",
-      "frozen": false,
+      "updated_at": "2026-12-03T18:39:48Z",
+      "head_sha": "9453d3fad99e4946592f88e03f504d5f40bcb67f",
+      "frozen": true,
       "reviews_snapshot": [
         {
           "name": "scholzj",
@@ -59311,6 +59340,11 @@
           "name": "katheris",
           "state": "COMMENTED",
           "timestamp": "2026-11-16T17:19:49Z"
+        },
+        {
+          "name": "scholzj",
+          "state": "APPROVED",
+          "timestamp": "2026-11-26T09:45:53Z"
         }
       ],
       "comments_snapshot": [
@@ -59325,6 +59359,14 @@
         {
           "name": "tinaselenge",
           "timestamp": "2026-11-17T13:28:51Z"
+        },
+        {
+          "name": "scholzj",
+          "timestamp": "2026-11-26T16:57:54Z"
+        },
+        {
+          "name": "katheris",
+          "timestamp": "2026-12-03T18:39:21Z"
         }
       ],
       "snapshots_fetched": true
@@ -59563,5 +59605,5 @@
       "snapshots_fetched": true
     }
   },
-  "watermark": "2026-11-29T20:31:43Z"
+  "watermark": "2026-12-03T22:21:38Z"
 }
