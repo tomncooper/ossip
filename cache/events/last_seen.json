@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-04T18:15:05+00:00",
+  "last_run": "2026-12-05T18:18:24+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -20428,7 +20428,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1246.html",
         "created_on": "2025-11-28T23:31:20.000Z",
-        "last_modified_on": "2026-11-30T04:02:24.000Z",
+        "last_modified_on": "2026-12-05T02:18:25.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22978,7 +22978,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1398.html",
         "created_on": "2026-11-17T19:45:22.000Z",
-        "last_modified_on": "2026-12-01T20:17:34.000Z",
+        "last_modified_on": "2026-12-04T22:03:51.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23199,7 +23199,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1412.html",
         "created_on": "2026-12-02T19:27:29.000Z",
-        "last_modified_on": "2026-12-02T23:16:59.000Z",
+        "last_modified_on": "2026-12-05T16:47:18.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -43740,40 +43740,6 @@
           "changes_requested": []
         }
       },
-      "strimzi:pr-1": {
-        "key": "strimzi:pr-1",
-        "project": "strimzi",
-        "reference": "SIP-4",
-        "title": "GitHub repository restructuring",
-        "state": "accepted",
-        "detail_url": "https://ossip.dev/sips/SIP-4.html",
-        "created_on": "2020-06-03T20:03:33Z",
-        "last_modified_on": null,
-        "merged_on": "2020-06-04T09:10:00Z",
-        "closed_on": null,
-        "last_activity": null,
-        "proposal_id": 4,
-        "pr_number": 1,
-        "vote_thread": null,
-        "reviews": {
-          "accepted": [
-            {
-              "name": "Frawless",
-              "timestamp": "2020-06-04T08:43:40Z"
-            },
-            {
-              "name": "ppatierno",
-              "timestamp": "2020-06-04T07:52:16Z"
-            },
-            {
-              "name": "tombentley",
-              "timestamp": "2020-06-04T07:34:03Z"
-            }
-          ],
-          "commented": [],
-          "changes_requested": []
-        }
-      },
       "strimzi:pr-260": {
         "key": "strimzi:pr-260",
         "project": "strimzi",
@@ -43802,6 +43768,40 @@
             {
               "name": "ppatierno",
               "timestamp": "2026-11-10T21:17:28Z"
+            }
+          ],
+          "commented": [],
+          "changes_requested": []
+        }
+      },
+      "strimzi:pr-1": {
+        "key": "strimzi:pr-1",
+        "project": "strimzi",
+        "reference": "SIP-4",
+        "title": "GitHub repository restructuring",
+        "state": "accepted",
+        "detail_url": "https://ossip.dev/sips/SIP-4.html",
+        "created_on": "2020-06-03T20:03:33Z",
+        "last_modified_on": null,
+        "merged_on": "2020-06-04T09:10:00Z",
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": 4,
+        "pr_number": 1,
+        "vote_thread": null,
+        "reviews": {
+          "accepted": [
+            {
+              "name": "Frawless",
+              "timestamp": "2020-06-04T08:43:40Z"
+            },
+            {
+              "name": "ppatierno",
+              "timestamp": "2020-06-04T07:52:16Z"
+            },
+            {
+              "name": "tombentley",
+              "timestamp": "2020-06-04T07:34:03Z"
             }
           ],
           "commented": [],
