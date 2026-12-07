@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-06T18:05:09+00:00",
+  "last_run": "2026-12-07T23:09:28+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -12571,10 +12571,10 @@
         "project": "kafka",
         "reference": "KIP-770",
         "title": "Replace \"buffered.records.per.partition\" & \"cache.max.bytes.buffering\" with \"{statestore.cache}/{input.buffer}.max.bytes\"",
-        "state": "unknown",
+        "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-770.html",
         "created_on": "2021-08-22T15:31:58.000Z",
-        "last_modified_on": "2022-12-01T22:44:51.000Z",
+        "last_modified_on": "2026-12-06T21:37:33.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -21006,7 +21006,7 @@
         "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1279.html",
         "created_on": "2026-02-13T06:23:54.000Z",
-        "last_modified_on": "2026-11-27T14:35:20.000Z",
+        "last_modified_on": "2026-12-07T16:52:08.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22876,7 +22876,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1393.html",
         "created_on": "2026-11-10T11:02:40.000Z",
-        "last_modified_on": "2026-11-30T12:49:15.000Z",
+        "last_modified_on": "2026-12-07T14:20:11.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23251,6 +23251,40 @@
         "detail_url": "https://ossip.dev/kips/KIP-1416.html",
         "created_on": "2026-12-06T00:09:55.000Z",
         "last_modified_on": "2026-12-06T13:21:57.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1417": {
+        "key": "kafka:kip-1417",
+        "project": "kafka",
+        "reference": "KIP-1417",
+        "title": "Support regular expression topic patterns for streams groups",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1417.html",
+        "created_on": "2026-12-07T01:29:02.000Z",
+        "last_modified_on": "2026-12-07T11:40:23.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1418": {
+        "key": "kafka:kip-1418",
+        "project": "kafka",
+        "reference": "KIP-1418",
+        "title": "Add new exception type for handing EOS commit timeouts in Kafka Streams",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1418.html",
+        "created_on": "2026-12-07T19:18:36.000Z",
+        "last_modified_on": "2026-12-07T20:54:22.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -43730,13 +43764,23 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-11-28T20:41:58Z",
+        "last_activity": "2026-12-07T17:41:10Z",
         "proposal_id": null,
         "pr_number": 264,
         "vote_thread": null,
         "reviews": {
-          "accepted": [],
-          "commented": [],
+          "accepted": [
+            {
+              "name": "im-konge",
+              "timestamp": "2026-12-07T09:27:16Z"
+            }
+          ],
+          "commented": [
+            {
+              "name": "katheris",
+              "timestamp": "2026-12-07T17:41:09Z"
+            }
+          ],
           "changes_requested": []
         }
       },
@@ -45943,7 +45987,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-11-26T15:59:25Z",
+        "last_activity": "2026-12-07T17:02:27Z",
         "proposal_id": 157,
         "pr_number": 157,
         "vote_thread": null,
