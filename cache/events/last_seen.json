@@ -21661,23 +21661,6 @@
         "vote_thread": null,
         "reviews": null
       },
-      "kafka:kip-20461": {
-        "key": "kafka:kip-20461",
-        "project": "kafka",
-        "reference": "KIP-20461",
-        "title": "Support Infinite Retention for Consumer Group Offsets",
-        "state": "under discussion",
-        "detail_url": "https://ossip.dev/kips/KIP-20461.html",
-        "created_on": "2026-04-16T15:55:36.000Z",
-        "last_modified_on": "2026-04-16T16:28:13.000Z",
-        "merged_on": null,
-        "closed_on": null,
-        "last_activity": null,
-        "proposal_id": null,
-        "pr_number": null,
-        "vote_thread": null,
-        "reviews": null
-      },
       "kafka:kip-1321": {
         "key": "kafka:kip-1321",
         "project": "kafka",
