@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-07T23:09:28+00:00",
+  "last_run": "2026-12-08T21:31:39+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -22107,11 +22107,11 @@
         "key": "kafka:kip-1347",
         "project": "kafka",
         "reference": "KIP-1347",
-        "title": "Overriding voter set on storage formatting",
+        "title": "KRaft Quorum Recovery",
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1347.html",
         "created_on": "2026-05-18T13:23:59.000Z",
-        "last_modified_on": "2026-06-04T07:51:06.000Z",
+        "last_modified_on": "2026-12-08T12:06:54.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22825,7 +22825,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1390.html",
         "created_on": "2026-10-31T15:55:26.000Z",
-        "last_modified_on": "2026-12-02T16:47:49.000Z",
+        "last_modified_on": "2026-12-08T13:09:07.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22876,7 +22876,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1393.html",
         "created_on": "2026-11-10T11:02:40.000Z",
-        "last_modified_on": "2026-12-07T14:20:11.000Z",
+        "last_modified_on": "2026-12-08T13:09:06.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23046,7 +23046,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1403.html",
         "created_on": "2026-11-23T21:56:34.000Z",
-        "last_modified_on": "2026-12-06T15:36:00.000Z",
+        "last_modified_on": "2026-12-08T00:37:45.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -43365,7 +43365,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-03T22:21:38Z",
+        "last_activity": "2026-12-08T20:23:24Z",
         "proposal_id": null,
         "pr_number": 253,
         "vote_thread": null,
@@ -43373,12 +43373,12 @@
           "accepted": [],
           "commented": [
             {
-              "name": "katheris",
-              "timestamp": "2026-12-03T17:21:14Z"
+              "name": "scholzj",
+              "timestamp": "2026-12-06T21:28:32Z"
             },
             {
-              "name": "scholzj",
-              "timestamp": "2026-11-26T16:55:23Z"
+              "name": "katheris",
+              "timestamp": "2026-12-03T17:21:14Z"
             },
             {
               "name": "tinaselenge",
@@ -43705,20 +43705,25 @@
         "key": "strimzi:pr-261",
         "project": "strimzi",
         "reference": "SIP-PR-261",
-        "title": "Make the KafkaRoller retry window configurable",
+        "title": "Make the KafkaRoller backoff configurable",
         "state": "under discussion",
         "detail_url": "https://ossip.dev/sips/SIP-PR-261.html",
         "created_on": "2026-11-23T00:01:41Z",
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-11-29T04:53:22Z",
+        "last_activity": "2026-12-08T16:39:15Z",
         "proposal_id": null,
         "pr_number": 261,
         "vote_thread": null,
         "reviews": {
           "accepted": [],
-          "commented": [],
+          "commented": [
+            {
+              "name": "tinaselenge",
+              "timestamp": "2026-12-08T10:10:10Z"
+            }
+          ],
           "changes_requested": [
             {
               "name": "scholzj",
@@ -46074,7 +46079,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-03T22:23:31Z",
+        "last_activity": "2026-12-08T13:24:36Z",
         "proposal_id": 160,
         "pr_number": 160,
         "vote_thread": null,
@@ -46083,7 +46088,7 @@
           "commented": [
             {
               "name": "MarkNSweep",
-              "timestamp": "2026-12-03T15:17:57Z"
+              "timestamp": "2026-12-08T13:24:36Z"
             },
             {
               "name": "k-wall",
