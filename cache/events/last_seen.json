@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-08T21:31:39+00:00",
+  "last_run": "2026-12-10T00:17:05+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -22111,7 +22111,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1347.html",
         "created_on": "2026-05-18T13:23:59.000Z",
-        "last_modified_on": "2026-12-08T12:06:54.000Z",
+        "last_modified_on": "2026-12-09T10:30:17.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23131,7 +23131,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1409.html",
         "created_on": "2026-12-01T01:42:10.000Z",
-        "last_modified_on": "2026-12-03T09:12:19.000Z",
+        "last_modified_on": "2026-12-09T09:16:47.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23246,11 +23246,11 @@
         "key": "kafka:kip-1416",
         "project": "kafka",
         "reference": "KIP-1416",
-        "title": "Use topic IDs instead of topic names in Kafka Streams",
-        "state": "unknown",
+        "title": "Use Topic IDs in Kafka Streams Assignments",
+        "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1416.html",
         "created_on": "2026-12-06T00:09:55.000Z",
-        "last_modified_on": "2026-12-06T13:21:57.000Z",
+        "last_modified_on": "2026-12-09T22:37:13.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -46079,7 +46079,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-08T13:24:36Z",
+        "last_activity": "2026-12-09T20:29:43Z",
         "proposal_id": 160,
         "pr_number": 160,
         "vote_thread": null,
@@ -46109,13 +46109,18 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-03T22:22:58Z",
+        "last_activity": "2026-12-09T20:30:38Z",
         "proposal_id": 159,
         "pr_number": 159,
         "vote_thread": null,
         "reviews": {
           "accepted": [],
-          "commented": [],
+          "commented": [
+            {
+              "name": "MarkNSweep",
+              "timestamp": "2026-12-09T09:45:30Z"
+            }
+          ],
           "changes_requested": []
         }
       },
@@ -46130,7 +46135,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-03T22:22:56Z",
+        "last_activity": "2026-12-09T20:29:24Z",
         "proposal_id": 158,
         "pr_number": 158,
         "vote_thread": null,

@@ -1,26 +1,26 @@
 {
   "version": 2,
-  "last_run": "2026-12-08T21:31:44+00:00",
+  "last_run": "2026-12-10T00:17:14+00:00",
   "cursors": {
     "kafka": {
-      "mastodon": 3855,
-      "bluesky": 3855
+      "mastodon": 3856,
+      "bluesky": 3856
     },
     "flink": {
-      "mastodon": 3855,
-      "bluesky": 3855
+      "mastodon": 3856,
+      "bluesky": 3856
     },
     "strimzi": {
-      "mastodon": 3855,
-      "bluesky": 3855
+      "mastodon": 3856,
+      "bluesky": 3856
     },
     "streamshub": {
-      "mastodon": 3855,
-      "bluesky": 3855
+      "mastodon": 3856,
+      "bluesky": 3856
     },
     "kroxylicious": {
-      "mastodon": 3855,
-      "bluesky": 3855
+      "mastodon": 3856,
+      "bluesky": 3856
     }
   },
   "pending": []
