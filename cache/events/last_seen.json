@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-10T00:17:05+00:00",
+  "last_run": "2026-12-11T02:49:23+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -21006,7 +21006,7 @@
         "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1279.html",
         "created_on": "2026-02-13T06:23:54.000Z",
-        "last_modified_on": "2026-12-07T16:52:08.000Z",
+        "last_modified_on": "2026-12-10T16:11:13.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -21737,7 +21737,7 @@
         "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1325.html",
         "created_on": "2026-04-23T18:22:41.000Z",
-        "last_modified_on": "2026-05-27T20:16:08.000Z",
+        "last_modified_on": "2026-12-10T17:09:32.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23285,6 +23285,40 @@
         "detail_url": "https://ossip.dev/kips/KIP-1418.html",
         "created_on": "2026-12-07T19:18:36.000Z",
         "last_modified_on": "2026-12-07T20:54:22.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1419": {
+        "key": "kafka:kip-1419",
+        "project": "kafka",
+        "reference": "KIP-1419",
+        "title": "Raise the share group size limit and add a per-group override",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1419.html",
+        "created_on": "2026-12-10T17:16:34.000Z",
+        "last_modified_on": "2026-12-10T19:01:25.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1420": {
+        "key": "kafka:kip-1420",
+        "project": "kafka",
+        "reference": "KIP-1420",
+        "title": "Preserve per-processor stream-time across restarts and rebalances",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1420.html",
+        "created_on": "2026-12-10T19:00:55.000Z",
+        "last_modified_on": "2026-12-10T19:48:02.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -43705,20 +43739,24 @@
         "key": "strimzi:pr-261",
         "project": "strimzi",
         "reference": "SIP-PR-261",
-        "title": "Make the KafkaRoller backoff configurable",
+        "title": "Make the number of KafkaRoller attempts configurable",
         "state": "under discussion",
         "detail_url": "https://ossip.dev/sips/SIP-PR-261.html",
         "created_on": "2026-11-23T00:01:41Z",
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-08T16:39:15Z",
+        "last_activity": "2026-12-10T15:04:59Z",
         "proposal_id": null,
         "pr_number": 261,
         "vote_thread": null,
         "reviews": {
           "accepted": [],
           "commented": [
+            {
+              "name": "katheris",
+              "timestamp": "2026-12-10T09:26:47Z"
+            },
             {
               "name": "tinaselenge",
               "timestamp": "2026-12-08T10:10:10Z"
@@ -46109,7 +46147,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-09T20:30:38Z",
+        "last_activity": "2026-12-10T09:23:50Z",
         "proposal_id": 159,
         "pr_number": 159,
         "vote_thread": null,
@@ -46118,7 +46156,7 @@
           "commented": [
             {
               "name": "MarkNSweep",
-              "timestamp": "2026-12-09T09:45:30Z"
+              "timestamp": "2026-12-10T09:23:50Z"
             }
           ],
           "changes_requested": []
