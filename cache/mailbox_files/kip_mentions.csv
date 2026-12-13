@@ -132573,3 +132573,8 @@ kip,mention_type,message_id,mbox_year,mbox_month,timestamp,from,vote
 1418,discuss,338,2026,12,2026-12-11 23:24:08+00:00,"""Bill Bejeck via dev"" <dev@kafka.apache.org>",
 1418,body,338,2026,12,2026-12-11 23:24:08+00:00,"""Bill Bejeck via dev"" <dev@kafka.apache.org>",
 892,body,338,2026,12,2026-12-11 23:24:08+00:00,"""Bill Bejeck via dev"" <dev@kafka.apache.org>",
+1325,subject,348,2026,12,2026-12-12 05:44:07+00:00,"""Muralidhar Basani via dev"" <dev@kafka.apache.org>",
+1325,discuss,348,2026,12,2026-12-12 05:44:07+00:00,"""Muralidhar Basani via dev"" <dev@kafka.apache.org>",
+1325,body,348,2026,12,2026-12-12 05:44:07+00:00,"""Muralidhar Basani via dev"" <dev@kafka.apache.org>",
+770,body,348,2026,12,2026-12-12 05:44:07+00:00,"""Muralidhar Basani via dev"" <dev@kafka.apache.org>",
+1279,body,355,2026,12,2026-12-12 17:27:00+00:00,"""Federico Valeri (Jira) via dev"" <dev@kafka.apache.org>",
