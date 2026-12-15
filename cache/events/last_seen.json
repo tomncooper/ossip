@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-14T01:14:53+00:00",
+  "last_run": "2026-12-15T06:55:18+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -21006,7 +21006,7 @@
         "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1279.html",
         "created_on": "2026-02-13T06:23:54.000Z",
-        "last_modified_on": "2026-12-12T17:18:47.000Z",
+        "last_modified_on": "2026-12-14T09:24:08.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22566,11 +22566,11 @@
         "key": "kafka:kip-1375",
         "project": "kafka",
         "reference": "KIP-1375",
-        "title": "Add SuspendReason to StateRestoreListener.onRestoreSuspended",
+        "title": "Add SuspendReason to StateRestoreListener.onRestoreSuspended and make StandbyUpdateListener Aware of Active Restoring Mode",
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1375.html",
         "created_on": "2026-09-05T04:25:43.000Z",
-        "last_modified_on": "2026-09-08T03:20:11.000Z",
+        "last_modified_on": "2026-12-15T01:51:53.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22907,10 +22907,10 @@
         "project": "kafka",
         "reference": "KIP-1395",
         "title": "Redelivery delay and backoff for share groups",
-        "state": "under discussion",
+        "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1395.html",
         "created_on": "2026-11-11T16:37:39.000Z",
-        "last_modified_on": "2026-12-06T03:05:35.000Z",
+        "last_modified_on": "2026-12-14T06:05:03.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23012,7 +23012,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1401.html",
         "created_on": "2026-11-20T16:29:45.000Z",
-        "last_modified_on": "2026-12-02T14:18:14.000Z",
+        "last_modified_on": "2026-12-14T16:49:05.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23046,7 +23046,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1403.html",
         "created_on": "2026-11-23T21:56:34.000Z",
-        "last_modified_on": "2026-12-08T00:37:45.000Z",
+        "last_modified_on": "2026-12-14T19:44:26.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23319,6 +23319,23 @@
         "detail_url": "https://ossip.dev/kips/KIP-1420.html",
         "created_on": "2026-12-10T19:00:55.000Z",
         "last_modified_on": "2026-12-10T19:48:02.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1421": {
+        "key": "kafka:kip-1421",
+        "project": "kafka",
+        "reference": "KIP-1421",
+        "title": "Client metrics for SASL/OAUTHBEARER token retrieval and refresh",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1421.html",
+        "created_on": "2026-12-04T16:12:20.000Z",
+        "last_modified_on": "2026-12-14T14:34:47.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -43807,7 +43824,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-07T17:41:10Z",
+        "last_activity": "2026-12-14T13:23:35Z",
         "proposal_id": null,
         "pr_number": 264,
         "vote_thread": null,
@@ -43819,6 +43836,10 @@
             }
           ],
           "commented": [
+            {
+              "name": "tinaselenge",
+              "timestamp": "2026-12-14T13:23:35Z"
+            },
             {
               "name": "katheris",
               "timestamp": "2026-12-07T17:41:09Z"
