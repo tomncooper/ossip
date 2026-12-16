@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-15T06:55:18+00:00",
+  "last_run": "2026-12-16T04:31:24+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -22111,7 +22111,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1347.html",
         "created_on": "2026-05-18T13:23:59.000Z",
-        "last_modified_on": "2026-12-09T10:30:17.000Z",
+        "last_modified_on": "2026-12-15T07:03:51.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23318,7 +23318,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1420.html",
         "created_on": "2026-12-10T19:00:55.000Z",
-        "last_modified_on": "2026-12-10T19:48:02.000Z",
+        "last_modified_on": "2026-12-15T17:38:15.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -43763,7 +43763,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-10T15:04:59Z",
+        "last_activity": "2026-12-15T17:48:14Z",
         "proposal_id": null,
         "pr_number": 261,
         "vote_thread": null,
@@ -43824,7 +43824,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-14T13:23:35Z",
+        "last_activity": "2026-12-15T11:01:49Z",
         "proposal_id": null,
         "pr_number": 264,
         "vote_thread": null,
@@ -43836,6 +43836,10 @@
             }
           ],
           "commented": [
+            {
+              "name": "ppatierno",
+              "timestamp": "2026-12-15T09:05:20Z"
+            },
             {
               "name": "tinaselenge",
               "timestamp": "2026-12-14T13:23:35Z"
