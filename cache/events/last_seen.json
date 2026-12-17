@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-16T19:35:19+00:00",
+  "last_run": "2026-12-17T15:58:41+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -21465,7 +21465,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1308.html",
         "created_on": "2026-03-31T21:53:38.000Z",
-        "last_modified_on": "2026-10-23T15:48:08.000Z",
+        "last_modified_on": "2026-12-17T06:49:16.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23080,7 +23080,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1406.html",
         "created_on": "2026-11-26T11:07:28.000Z",
-        "last_modified_on": "2026-11-26T11:15:57.000Z",
+        "last_modified_on": "2026-12-17T14:59:31.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23131,7 +23131,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1409.html",
         "created_on": "2026-12-01T01:42:10.000Z",
-        "last_modified_on": "2026-12-09T09:16:47.000Z",
+        "last_modified_on": "2026-12-17T15:54:17.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23318,7 +23318,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1420.html",
         "created_on": "2026-12-10T19:00:55.000Z",
-        "last_modified_on": "2026-12-15T17:38:15.000Z",
+        "last_modified_on": "2026-12-17T15:42:47.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23335,7 +23335,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1421.html",
         "created_on": "2026-12-04T16:12:20.000Z",
-        "last_modified_on": "2026-12-14T14:34:47.000Z",
+        "last_modified_on": "2026-12-17T14:59:53.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -44381,7 +44381,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-11-27T10:16:46Z",
+        "last_activity": "2026-12-17T14:09:25Z",
         "proposal_id": 93,
         "pr_number": 93,
         "vote_thread": null,
@@ -44389,7 +44389,7 @@
           "accepted": [
             {
               "name": "k-wall",
-              "timestamp": "2026-07-31T16:28:34Z"
+              "timestamp": "2026-12-17T14:09:25Z"
             },
             {
               "name": "tombentley",
