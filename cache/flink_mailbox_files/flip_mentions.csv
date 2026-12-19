@@ -53227,3 +53227,9 @@ flip,mention_type,message_id,mbox_year,mbox_month,timestamp,from,vote
 307,subject,345,2026,12,2026-12-16 15:22:06+00:00,"""ZackFair via dev"" <dev@flink.apache.org>",
 307,discuss,345,2026,12,2026-12-16 15:22:06+00:00,"""ZackFair via dev"" <dev@flink.apache.org>",
 307,body,345,2026,12,2026-12-16 15:22:06+00:00,"""ZackFair via dev"" <dev@flink.apache.org>",
+623,subject,389,2026,12,2026-12-18 20:07:38+00:00,"""Martijn Visser via dev"" <dev@flink.apache.org>",
+623,vote,389,2026,12,2026-12-18 20:07:38+00:00,"""Martijn Visser via dev"" <dev@flink.apache.org>",+1
+623,body,389,2026,12,2026-12-18 20:07:38+00:00,"""Martijn Visser via dev"" <dev@flink.apache.org>",
+623,subject,390,2026,12,2026-12-18 20:11:38+00:00,"""Martijn Visser via dev"" <dev@flink.apache.org>",
+623,vote,390,2026,12,2026-12-18 20:11:38+00:00,"""Martijn Visser via dev"" <dev@flink.apache.org>",+1
+623,body,390,2026,12,2026-12-18 20:11:38+00:00,"""Martijn Visser via dev"" <dev@flink.apache.org>",
