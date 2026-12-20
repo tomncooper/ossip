@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-19T15:07:54+00:00",
+  "last_run": "2026-12-20T15:24:36+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -19459,7 +19459,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1187.html",
         "created_on": "2025-06-15T15:35:57.000Z",
-        "last_modified_on": "2026-05-26T06:09:47.000Z",
+        "last_modified_on": "2026-12-20T10:58:25.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -20819,7 +20819,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1269.html",
         "created_on": "2026-01-08T02:39:27.000Z",
-        "last_modified_on": "2026-04-13T11:32:04.000Z",
+        "last_modified_on": "2026-12-20T11:28:20.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -21006,7 +21006,7 @@
         "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1279.html",
         "created_on": "2026-02-13T06:23:54.000Z",
-        "last_modified_on": "2026-12-18T15:10:05.000Z",
+        "last_modified_on": "2026-12-20T11:01:18.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22023,10 +22023,10 @@
         "project": "kafka",
         "reference": "KIP-1342",
         "title": "Deprecate Authorizer#aclCount",
-        "state": "under discussion",
+        "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1342.html",
         "created_on": "2026-05-16T10:20:26.000Z",
-        "last_modified_on": "2026-12-02T16:45:32.000Z",
+        "last_modified_on": "2026-12-19T16:23:22.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22723,13 +22723,13 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1384.html",
         "created_on": "2026-10-20T07:16:17.000Z",
-        "last_modified_on": "2026-12-19T13:28:31.000Z",
+        "last_modified_on": "2026-12-20T01:15:40.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
         "proposal_id": null,
         "pr_number": null,
-        "vote_thread": null,
+        "vote_thread": "https://lists.apache.org/thread.html/9ld8htsgy5yon15gq696kf6kxbx2pvky",
         "reviews": null
       },
       "kafka:kip-1385": {
