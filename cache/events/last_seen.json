@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-22T17:04:34+00:00",
+  "last_run": "2026-12-23T16:49:57+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -21462,10 +21462,10 @@
         "project": "kafka",
         "reference": "KIP-1308",
         "title": "Extend Header API for Common Value Types",
-        "state": "under discussion",
+        "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1308.html",
         "created_on": "2026-03-31T21:53:38.000Z",
-        "last_modified_on": "2026-12-17T06:49:16.000Z",
+        "last_modified_on": "2026-12-22T17:38:01.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -21683,10 +21683,10 @@
         "project": "kafka",
         "reference": "KIP-1322",
         "title": "Add metrics to Kraft that measure the number of fetch timeouts and election timeouts",
-        "state": "under discussion",
+        "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1322.html",
         "created_on": "2026-04-21T17:04:22.000Z",
-        "last_modified_on": "2026-11-30T16:42:43.000Z",
+        "last_modified_on": "2026-12-22T19:42:47.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22026,7 +22026,7 @@
         "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1342.html",
         "created_on": "2026-05-16T10:20:26.000Z",
-        "last_modified_on": "2026-12-19T16:23:22.000Z",
+        "last_modified_on": "2026-12-23T08:00:21.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23029,7 +23029,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1402.html",
         "created_on": "2026-11-22T00:31:47.000Z",
-        "last_modified_on": "2026-12-22T14:45:38.000Z",
+        "last_modified_on": "2026-12-23T13:35:23.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23335,7 +23335,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1421.html",
         "created_on": "2026-12-04T16:12:20.000Z",
-        "last_modified_on": "2026-12-17T17:54:42.000Z",
+        "last_modified_on": "2026-12-23T11:55:13.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23369,7 +23369,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1423.html",
         "created_on": "2026-11-06T18:44:24.000Z",
-        "last_modified_on": "2026-12-21T20:22:17.000Z",
+        "last_modified_on": "2026-12-22T21:44:45.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23403,7 +23403,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1425.html",
         "created_on": "2026-12-21T23:48:45.000Z",
-        "last_modified_on": "2026-12-22T07:27:43.000Z",
+        "last_modified_on": "2026-12-23T07:03:18.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -43867,12 +43867,21 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-11-29T20:31:43Z",
+        "last_activity": "2026-12-23T12:26:16Z",
         "proposal_id": null,
         "pr_number": 263,
         "vote_thread": null,
         "reviews": {
-          "accepted": [],
+          "accepted": [
+            {
+              "name": "im-konge",
+              "timestamp": "2026-12-07T08:50:34Z"
+            },
+            {
+              "name": "Frawless",
+              "timestamp": "2026-12-06T23:27:17Z"
+            }
+          ],
           "commented": [
             {
               "name": "mimaison",
@@ -46211,7 +46220,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-09T20:29:43Z",
+        "last_activity": "2026-12-23T09:39:38Z",
         "proposal_id": 160,
         "pr_number": 160,
         "vote_thread": null,
@@ -46241,13 +46250,17 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-10T09:23:50Z",
+        "last_activity": "2026-12-23T09:40:24Z",
         "proposal_id": 159,
         "pr_number": 159,
         "vote_thread": null,
         "reviews": {
           "accepted": [],
           "commented": [
+            {
+              "name": "tombentley",
+              "timestamp": "2026-12-23T01:49:19Z"
+            },
             {
               "name": "MarkNSweep",
               "timestamp": "2026-12-10T09:23:50Z"
@@ -46267,13 +46280,17 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-09T20:29:24Z",
+        "last_activity": "2026-12-23T09:40:22Z",
         "proposal_id": 158,
         "pr_number": 158,
         "vote_thread": null,
         "reviews": {
           "accepted": [],
           "commented": [
+            {
+              "name": "tombentley",
+              "timestamp": "2026-12-23T01:21:06Z"
+            },
             {
               "name": "MarkNSweep",
               "timestamp": "2026-12-03T15:32:33Z"
