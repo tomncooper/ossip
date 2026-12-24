@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-23T16:49:57+00:00",
+  "last_run": "2026-12-24T16:43:58+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -22720,10 +22720,10 @@
         "project": "kafka",
         "reference": "KIP-1384",
         "title": "Base image for system test dependencies",
-        "state": "under discussion",
+        "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1384.html",
         "created_on": "2026-10-20T07:16:17.000Z",
-        "last_modified_on": "2026-12-22T00:39:04.000Z",
+        "last_modified_on": "2026-12-24T08:19:50.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23369,7 +23369,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1423.html",
         "created_on": "2026-11-06T18:44:24.000Z",
-        "last_modified_on": "2026-12-22T21:44:45.000Z",
+        "last_modified_on": "2026-12-23T22:14:34.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23404,6 +23404,23 @@
         "detail_url": "https://ossip.dev/kips/KIP-1425.html",
         "created_on": "2026-12-21T23:48:45.000Z",
         "last_modified_on": "2026-12-23T07:03:18.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1426": {
+        "key": "kafka:kip-1426",
+        "project": "kafka",
+        "reference": "KIP-1426",
+        "title": "Improve internal topic deletion in kafka-streams-groups.sh",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1426.html",
+        "created_on": "2026-12-23T19:47:03.000Z",
+        "last_modified_on": "2026-12-23T22:38:27.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -43832,7 +43849,7 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-21T21:37:44Z",
+        "last_activity": "2026-12-23T18:27:18Z",
         "proposal_id": null,
         "pr_number": 261,
         "vote_thread": null,
@@ -43902,12 +43919,20 @@
         "last_modified_on": null,
         "merged_on": null,
         "closed_on": null,
-        "last_activity": "2026-12-15T11:01:49Z",
+        "last_activity": "2026-12-24T13:38:33Z",
         "proposal_id": null,
         "pr_number": 264,
         "vote_thread": null,
         "reviews": {
           "accepted": [
+            {
+              "name": "ppatierno",
+              "timestamp": "2026-12-24T13:34:26Z"
+            },
+            {
+              "name": "tinaselenge",
+              "timestamp": "2026-12-21T10:24:32Z"
+            },
             {
               "name": "im-konge",
               "timestamp": "2026-12-07T09:27:16Z"
@@ -43915,16 +43940,8 @@
           ],
           "commented": [
             {
-              "name": "ppatierno",
-              "timestamp": "2026-12-15T09:05:20Z"
-            },
-            {
-              "name": "tinaselenge",
-              "timestamp": "2026-12-14T13:23:35Z"
-            },
-            {
               "name": "katheris",
-              "timestamp": "2026-12-07T17:41:09Z"
+              "timestamp": "2026-12-17T19:56:11Z"
             }
           ],
           "changes_requested": []
@@ -43961,6 +43978,32 @@
             }
           ],
           "commented": [],
+          "changes_requested": []
+        }
+      },
+      "strimzi:pr-266": {
+        "key": "strimzi:pr-266",
+        "project": "strimzi",
+        "reference": "SIP-PR-266",
+        "title": "ELR roller availability awareness",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/sips/SIP-PR-266.html",
+        "created_on": "2026-12-24T08:39:36Z",
+        "last_modified_on": null,
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": "2026-12-24T12:43:21Z",
+        "proposal_id": null,
+        "pr_number": 266,
+        "vote_thread": null,
+        "reviews": {
+          "accepted": [],
+          "commented": [
+            {
+              "name": "scholzj",
+              "timestamp": "2026-12-24T10:18:33Z"
+            }
+          ],
           "changes_requested": []
         }
       },
