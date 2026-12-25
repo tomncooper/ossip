@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-24T16:43:58+00:00",
+  "last_run": "2026-12-25T16:46:03+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -23063,13 +23063,13 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1405.html",
         "created_on": "2026-11-24T17:28:55.000Z",
-        "last_modified_on": "2026-11-28T05:17:55.000Z",
+        "last_modified_on": "2026-12-25T11:49:00.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
         "proposal_id": null,
         "pr_number": null,
-        "vote_thread": null,
+        "vote_thread": "https://lists.apache.org/thread/p70khq3hhw69wld13jfv58n0fvmxhktx",
         "reviews": null
       },
       "kafka:kip-1406": {
@@ -23421,6 +23421,40 @@
         "detail_url": "https://ossip.dev/kips/KIP-1426.html",
         "created_on": "2026-12-23T19:47:03.000Z",
         "last_modified_on": "2026-12-23T22:38:27.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1427": {
+        "key": "kafka:kip-1427",
+        "project": "kafka",
+        "reference": "KIP-1427",
+        "title": "Disallow zero for retry.backoff.ms",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1427.html",
+        "created_on": "2026-12-25T11:50:17.000Z",
+        "last_modified_on": "2026-12-25T15:46:16.000Z",
+        "merged_on": null,
+        "closed_on": null,
+        "last_activity": null,
+        "proposal_id": null,
+        "pr_number": null,
+        "vote_thread": null,
+        "reviews": null
+      },
+      "kafka:kip-1428": {
+        "key": "kafka:kip-1428",
+        "project": "kafka",
+        "reference": "KIP-1428",
+        "title": "Add a top-level error to DescribeTopicPartitionsResponse",
+        "state": "under discussion",
+        "detail_url": "https://ossip.dev/kips/KIP-1428.html",
+        "created_on": "2026-12-25T12:17:34.000Z",
+        "last_modified_on": "2026-12-25T15:46:32.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
