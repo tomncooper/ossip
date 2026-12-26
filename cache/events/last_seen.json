@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-25T16:46:03+00:00",
+  "last_run": "2026-12-26T15:50:51+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -22566,11 +22566,11 @@
         "key": "kafka:kip-1375",
         "project": "kafka",
         "reference": "KIP-1375",
-        "title": "Add SuspendReason to StateRestoreListener.onRestoreSuspended and make StandbyUpdateListener Aware of Active Restoring Mode",
+        "title": "Add SuspendReason to StateRestoreListener and Make StandbyUpdateListener Aware of Active-Restoring Mode",
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1375.html",
         "created_on": "2026-09-05T04:25:43.000Z",
-        "last_modified_on": "2026-12-21T02:32:10.000Z",
+        "last_modified_on": "2026-12-26T04:04:45.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -23029,7 +23029,7 @@
         "state": "under discussion",
         "detail_url": "https://ossip.dev/kips/KIP-1402.html",
         "created_on": "2026-11-22T00:31:47.000Z",
-        "last_modified_on": "2026-12-23T13:35:23.000Z",
+        "last_modified_on": "2026-12-26T10:31:53.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
