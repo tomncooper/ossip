@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-26T15:50:51+00:00",
+  "last_run": "2026-12-27T16:28:53+00:00",
   "projects": {
     "kafka": {
       "kafka:kip-1": {
@@ -22723,7 +22723,7 @@
         "state": "accepted",
         "detail_url": "https://ossip.dev/kips/KIP-1384.html",
         "created_on": "2026-10-20T07:16:17.000Z",
-        "last_modified_on": "2026-12-24T08:19:50.000Z",
+        "last_modified_on": "2026-12-27T05:56:16.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22978,7 +22978,7 @@
         "state": "unknown",
         "detail_url": "https://ossip.dev/kips/KIP-1399.html",
         "created_on": "2026-11-18T13:49:11.000Z",
-        "last_modified_on": "2026-12-19T04:37:21.000Z",
+        "last_modified_on": "2026-12-27T12:46:04.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
@@ -22995,7 +22995,7 @@
         "state": "unknown",
         "detail_url": "https://ossip.dev/kips/KIP-1400.html",
         "created_on": "2026-11-20T03:20:47.000Z",
-        "last_modified_on": "2026-11-20T16:06:21.000Z",
+        "last_modified_on": "2026-12-27T14:49:24.000Z",
         "merged_on": null,
         "closed_on": null,
         "last_activity": null,
