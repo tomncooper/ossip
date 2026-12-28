@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T03:10:26.447919+00:00",
+  "last_updated": "2026-12-28T03:55:52.680504+00:00",
   "source_url": "https://downloads.apache.org/kafka/KEYS",
   "committers": [
     {
@@ -276,6 +276,13 @@
         "stanislavkozlovski@apache.org"
       ],
       "raw_uid": "Stanislav Kozlovski <stanislavkozlovski@apache.org>"
+    },
+    {
+      "name": "Sushant Mahajan",
+      "emails": [
+        "smjn@apache.org"
+      ],
+      "raw_uid": "Sushant Mahajan <smjn@apache.org>"
     },
     {
       "name": "TengYao Chi",
