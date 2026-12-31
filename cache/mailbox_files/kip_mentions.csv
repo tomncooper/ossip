@@ -133145,3 +133145,12 @@ kip,mention_type,message_id,mbox_year,mbox_month,timestamp,from,vote
 1102,body,824,2026,12,2026-12-30 18:24:36+00:00,"""Chia-Ping Tsai via dev"" <dev@kafka.apache.org>",
 1313,body,824,2026,12,2026-12-30 18:24:36+00:00,"""Chia-Ping Tsai via dev"" <dev@kafka.apache.org>",
 1428,body,824,2026,12,2026-12-30 18:24:36+00:00,"""Chia-Ping Tsai via dev"" <dev@kafka.apache.org>",
+1402,subject,832,2026,12,2026-12-31 04:37:33+00:00,"""Eric Chang via dev"" <dev@kafka.apache.org>",
+1402,vote,832,2026,12,2026-12-31 04:37:33+00:00,"""Eric Chang via dev"" <dev@kafka.apache.org>",
+1402,body,832,2026,12,2026-12-31 04:37:33+00:00,"""Eric Chang via dev"" <dev@kafka.apache.org>",
+1311,body,832,2026,12,2026-12-31 04:37:33+00:00,"""Eric Chang via dev"" <dev@kafka.apache.org>",
+1396,body,833,2026,12,2026-12-31 06:38:00+00:00,"""Aditya (Jira) via dev"" <dev@kafka.apache.org>",
+1402,subject,837,2026,12,2026-12-31 17:00:04+00:00,Chia-Ping Tsai <chia7712@gmail.com>,
+1402,vote,837,2026,12,2026-12-31 17:00:04+00:00,Chia-Ping Tsai <chia7712@gmail.com>,+1
+1402,body,837,2026,12,2026-12-31 17:00:04+00:00,Chia-Ping Tsai <chia7712@gmail.com>,
+1311,body,837,2026,12,2026-12-31 17:00:04+00:00,Chia-Ping Tsai <chia7712@gmail.com>,
