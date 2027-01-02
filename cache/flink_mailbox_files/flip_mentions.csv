@@ -53248,3 +53248,5 @@ flip,mention_type,message_id,mbox_year,mbox_month,timestamp,from,vote
 113,body,496,2026,12,2026-12-26 04:48:00+00:00,"""Tomoyuki NAKAMURA (Jira) via dev"" <dev@flink.apache.org>",
 613,body,533,2026,12,2026-12-29 07:34:10+00:00,=?UTF-8?B?6rmA7Iq56rCR?= <seunggabi@gmail.com>,
 509,body,10,2027,1,2027-01-01 13:06:00+00:00,"""seunggabi (Jira) via dev"" <dev@flink.apache.org>",
+579,body,11,2027,1,2027-01-02 04:56:00+00:00,"""Neo Sun (Jira) via dev"" <dev@flink.apache.org>",
+579,body,12,2027,1,2027-01-02 04:56:00+00:00,"""Neo Sun (Jira) via dev"" <dev@flink.apache.org>",
